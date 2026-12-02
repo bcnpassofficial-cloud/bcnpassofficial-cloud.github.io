@@ -53,7 +53,7 @@
 
     <nav class="main-nav" id="mainNav">
       <a class="nav-btn" href="/">Home</a>
-      <a class="nav-btn" href="/tickets/">Tickets</a>
+      <a class="nav-btn" href="/tickets/">Attractions</a>
       <a class="nav-btn" href="/day-trips/">Day Trips</a>
       <a class="nav-btn active" href="/itinerary/">Itinerary</a>
       <a class="nav-btn" href="/feedback/">Feedback</a>
@@ -111,7 +111,7 @@
         <span class="itin-tag itin-tag-book">Book ahead</span>
         <span class="itin-tag itin-tag-free">Free entry</span>
         <span class="itin-tag itin-tag-shop">Shopping</span>
-        <span class="itin-legend-note">Ticket links go to the official sites — see the full <a href="/tickets/">Tickets</a> page for more options.</span>
+        <span class="itin-legend-note">Ticket links go to the official sites — see the full <a href="/tickets/">Attractions</a> page for more options.</span>
       </div>
       <div class="itinerary-days" id="itineraryDays">
     <div class="plan plan-active" id="plan-1" data-plan="1">
@@ -1409,7 +1409,7 @@
 
     </div>
       </div>
-      <p class="itin-note">Not in these plans: CosmoCaixa and L'Aquàrium Barcelona — they need a half-day each or have seasonal hours. The 3-, 4- and 5-day plans include the free Tibidabo church and views; the amusement park takes about half a day. See the <a href="/tickets/">Tickets</a> page to add more and swap out a stop.</p>
+      <p class="itin-note">Not in these plans: CosmoCaixa and L'Aquàrium Barcelona — they need a half-day each or have seasonal hours. The 3-, 4- and 5-day plans include the free Tibidabo church and views; the amusement park takes about half a day. See the <a href="/tickets/">Attractions</a> page to add more and swap out a stop.</p>
     </div>
 
 <!--GEN-START-->
@@ -3032,7 +3032,7 @@
 
     <nav class="footer-links">
       <a href="/">Home</a>
-      <a href="/tickets/">Tickets</a>
+      <a href="/tickets/">Attractions</a>
       <a href="/day-trips/">Day Trips</a>
       <a href="/itinerary/">Itinerary</a>
       <a href="/savings/">Savings</a>
@@ -3141,7 +3141,7 @@ if (itinTabs.length){
     var names = chosen.map(function(c){return D.cats[c];}).join(' + ') + (sel.tib ? ' (church & views)' : '');
     var h = '<div class="plan-head"><h3 class="plan-title">'+days+(days>1?' days':' day')+' · '+esc(names)+'</h3><button type="button" class="btn btn-primary itin-pdf" id="genPdf">⬇ Save as PDF</button></div>';
     for (var i=0;i<days;i++) h += plan[i] ? dayHtml(i+1, plan[i]) : moreHtml(i+1);
-    if (chosen.length <= 2 && plan.length < days) h += '<p class="itin-note">Want to fill the extra days? Try a <a href="#daytrips">day trip</a> or browse activities on the <a href="/tickets/">Tickets</a> page.</p>';
+    if (chosen.length <= 2 && plan.length < days) h += '<p class="itin-note">Want to fill the extra days? Try a <a href="#daytrips">day trip</a> or browse activities on the <a href="/tickets/">Attractions</a> page.</p>';
     if (sel.tib) h += '<p class="itin-note"><strong>Tibidabo:</strong> these plans include the free hilltop church and views. Visiting the amusement park takes about half a day — it would replace the afternoon of that day. Open days are limited: check the <a href="https://tibidabo.cat/en" target="_blank" rel="noopener">official calendar</a> first.</p>';
     h += '<p class="itin-note">Prefer a classic plan? See our <a href="#plan-'+days+'">ready-made '+days+'-day plan</a>.</p>';
     out.innerHTML = h;
