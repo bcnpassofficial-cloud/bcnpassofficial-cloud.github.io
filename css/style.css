@@ -979,3 +979,10 @@ button{font-family:var(--font-body);cursor:pointer;}
 }
 @media print{.xmas-sticker{transform:none;box-shadow:none;}}
 /*XMAS-CSS-END*/
+
+/*FAIRS-CSS*/
+.xmas-sticker.fairs-sticker{background:#EAF4F4;border-color:var(--teal);transform:rotate(0.5deg);margin-top:34px;box-shadow:0 8px 0 rgba(46,111,113,0.16), var(--shadow);}
+.xmas-sticker.fairs-sticker .sticker-tag{background:var(--teal);}
+.fairs-sticker .sticker-num{background:var(--sand);}
+.fairs-sticker .sticker-streets{grid-template-columns:repeat(auto-fit,minmax(230px,1fr));}
+@media (max-width:640px){.xmas-sticker.fairs-sticker{transform:none;}}
