@@ -986,3 +986,5 @@ button{font-family:var(--font-body);cursor:pointer;}
 .fairs-sticker .sticker-num{background:var(--sand);}
 .fairs-sticker .sticker-streets{grid-template-columns:repeat(auto-fit,minmax(230px,1fr));}
 @media (max-width:640px){.xmas-sticker.fairs-sticker{transform:none;}}
+.sticker-info{display:block;margin:3px 0 0;font-size:13px;font-weight:600;color:var(--teal);text-decoration:none;}
+.sticker-info:hover,.sticker-info:focus{text-decoration:underline;}
