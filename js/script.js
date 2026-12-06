@@ -152,7 +152,8 @@ if (ticketSearch) {
       panel.querySelectorAll('.ticket-grid').forEach((grid) => {
         let hits = 0;
         grid.querySelectorAll('.ticket-card').forEach((card) => {
-          const match = norm(card.textContent).includes(q);
+          const pr = card.querySelector('.partner-row');
+          const match = norm(pr ? card.textContent.replace(pr.textContent, '') : card.textContent).includes(q);
           card.classList.toggle('is-hit-hidden', !match);
           if (match) hits++;
         });
