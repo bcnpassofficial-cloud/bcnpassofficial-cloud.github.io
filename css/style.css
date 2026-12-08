@@ -1044,3 +1044,4 @@ button{font-family:var(--font-body);cursor:pointer;}
 .ticket-search-row input{flex:1 1 auto;min-width:0;}
 .ticket-search-row .btn{white-space:nowrap;}
 .act-search{margin-bottom:14px;}
+.cat-nav + .ticket-search{margin-top:-16px;}
