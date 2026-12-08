@@ -17,7 +17,7 @@
 <meta property="og:site_name" content="BCN Pass Official">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/images/logo-icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/css/style.css?v=13">
+<link rel="stylesheet" href="/css/style.css?v=14">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bcnpassofficial.com/"},{"@type":"ListItem","position":2,"name":"Activities","item":"https://bcnpassofficial.com/activities/"}]}</script>
 </head>
 <body>
@@ -76,6 +76,13 @@
     <p>Food tours, cruises, flights, diving and hiking — organised by type so you can find the right day out. Some can be booked through <strong>our partner</strong> (marked “Partner link”); the free self-guided hikes need no booking.</p>
   </div>
   <div class="affiliate-note">Cards marked <strong>Partner link</strong> are booked through our partner and we may earn a small commission at no extra cost to you. We do not endorse any provider. See <a href="/disclosure/">Disclosure</a>. After booking, <strong>follow the instructions from our partner</strong>.</div>
+  <div class="ticket-search act-search">
+    <div class="ticket-search-row">
+      <input type="search" id="actSearch" placeholder="Search activities — e.g. balloon, hiking, paella, Montserrat…" aria-label="Search activities" autocomplete="off">
+      <button type="button" class="btn btn-primary" id="actSearchBtn">Search</button>
+    </div>
+    <p class="ticket-noresults" id="actNoResults" hidden>No activities found — try another word.</p>
+  </div>
   <div class="act-chips" role="group" aria-label="Filter activities"><button type="button" class="act-chip active" data-filter="all">All</button><button type="button" class="act-chip" data-filter="food">Food &amp; drink</button><button type="button" class="act-chip" data-filter="city">City &amp; culture</button><button type="button" class="act-chip" data-filter="water">On the water</button><button type="button" class="act-chip" data-filter="air">Adventure &amp; air</button><button type="button" class="act-chip" data-filter="hiking">Hiking</button><button type="button" class="act-chip" data-filter="more">Padel, cars &amp; boats</button></div>
 <section class="act-section" id="food" data-cat="food">
   <h2 class="act-h2">Food &amp; drink</h2>
@@ -411,11 +418,48 @@
 <script>
 (function(){
   var chips=document.querySelectorAll('.act-chip'),secs=document.querySelectorAll('.act-section');
+  var inp=document.getElementById('actSearch'),btn=document.getElementById('actSearchBtn'),none=document.getElementById('actNoResults');
+  var current='all';
+  function norm(t){return t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
   function show(k){
+    current=k;
     chips.forEach(function(c){c.classList.toggle('active',c.dataset.filter===k);});
-    secs.forEach(function(s){s.style.display=(k==='all'||s.dataset.cat===k)?'':'none';});
+    if(inp.value){inp.value='';}
+    run();
+  }
+  function run(){
+    var q=norm(inp.value.trim());
+    if(q.length<2){
+      none.hidden=true;
+      document.querySelectorAll('.act-card,.act-sub,.act-ticket-grid').forEach(function(e){e.style.display='';});
+      secs.forEach(function(s){s.style.display=(current==='all'||s.dataset.cat===current)?'':'none';});
+      return;
+    }
+    var total=0;
+    secs.forEach(function(s){
+      var hits=0;
+      s.querySelectorAll('.act-card,.ticket-card').forEach(function(c){
+        var pr=c.querySelector('.partner-row');
+        var txt=norm(pr?c.textContent.replace(pr.textContent,''):c.textContent);
+        var ok=txt.indexOf(q)>-1||norm(s.querySelector('.act-h2').textContent).indexOf(q)>-1;
+        c.style.display=ok?'':'none';
+        if(ok&&c.offsetParent!==null||ok&&!c.hasAttribute('data-hide-after'))hits++;
+      });
+      s.querySelectorAll('.act-ticket-grid').forEach(function(g){
+        var any=Array.prototype.some.call(g.querySelectorAll('.ticket-card'),function(c){return c.style.display!=='none';});
+        g.style.display=any?'':'none';
+        var h=g.previousElementSibling;
+        if(h&&h.classList.contains('act-sub'))h.style.display=any?'':'none';
+      });
+      s.style.display=hits?'':'none';
+      total+=hits;
+    });
+    none.hidden=total>0;
   }
   chips.forEach(function(c){c.addEventListener('click',function(){show(c.dataset.filter);});});
+  inp.addEventListener('input',run);
+  btn.addEventListener('click',function(){run();inp.focus();});
+  inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();run();}if(e.key==='Escape'){inp.value='';run();}});
   var h=(location.hash||'').replace('#','');
   if(h&&document.getElementById(h)&&document.getElementById(h).classList.contains('act-section')) show(h);
 })();
