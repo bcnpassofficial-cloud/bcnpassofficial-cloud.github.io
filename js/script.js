@@ -171,8 +171,6 @@ if (ticketSearch) {
     noRes.hidden = total > 0;
   };
   ticketSearch.addEventListener('input', runSearch);
-  const ticketSearchBtn = document.getElementById('ticketSearchBtn');
-  if (ticketSearchBtn) ticketSearchBtn.addEventListener('click', () => { runSearch(); ticketSearch.focus(); });
   ticketSearch.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') { e.preventDefault(); runSearch(); }
     if (e.key === 'Escape') { ticketSearch.value = ''; runSearch(); }

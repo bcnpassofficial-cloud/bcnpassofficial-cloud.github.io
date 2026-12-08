@@ -79,7 +79,6 @@
   <div class="ticket-search act-search">
     <div class="ticket-search-row">
       <input type="search" id="actSearch" placeholder="Search activities — e.g. balloon, hiking, paella, Montserrat…" aria-label="Search activities" autocomplete="off">
-      <button type="button" class="btn btn-primary" id="actSearchBtn">Search</button>
     </div>
     <p class="ticket-noresults" id="actNoResults" hidden>No activities found — try another word.</p>
   </div>
@@ -414,11 +413,11 @@
 </footer>
 
 <script src="/js/expiry.js" defer></script>
-<script src="/js/script.js?v=9"></script>
+<script src="/js/script.js?v=10"></script>
 <script>
 (function(){
   var chips=document.querySelectorAll('.act-chip'),secs=document.querySelectorAll('.act-section');
-  var inp=document.getElementById('actSearch'),btn=document.getElementById('actSearchBtn'),none=document.getElementById('actNoResults');
+  var inp=document.getElementById('actSearch'),none=document.getElementById('actNoResults');
   var current='all';
   function norm(t){return t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
   function show(k){
@@ -458,7 +457,6 @@
   }
   chips.forEach(function(c){c.addEventListener('click',function(){show(c.dataset.filter);});});
   inp.addEventListener('input',run);
-  btn.addEventListener('click',function(){run();inp.focus();});
   inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();run();}if(e.key==='Escape'){inp.value='';run();}});
   var h=(location.hash||'').replace('#','');
   if(h&&document.getElementById(h)&&document.getElementById(h).classList.contains('act-section')) show(h);
