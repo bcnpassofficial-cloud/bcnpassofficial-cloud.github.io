@@ -1037,3 +1037,9 @@ button{font-family:var(--font-body);cursor:pointer;}
 .act-tips{background:#FFF8E6;border:1px solid var(--sand);border-radius:12px;padding:12px 16px;font-size:14px;margin:0 0 18px;}
 .act-section .itin-callout{margin:0 0 18px;}
 @media(max-width:560px){.act-hero h1{font-size:27px;}.act-chips{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;}.act-chip{white-space:nowrap;}}
+
+.act-sub{font-size:17px;color:var(--teal-dark);margin:26px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--border);}
+.act-section .disclaimer-box{margin-bottom:8px;}
+.ticket-search-row{display:flex;gap:10px;align-items:stretch;}
+.ticket-search-row input{flex:1 1 auto;min-width:0;}
+.ticket-search-row .btn{white-space:nowrap;}
