@@ -242,6 +242,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bcnpassofficial.com/itinerary/"/>
   </url>
   <url>
+    <loc>https://bcnpassofficial.com/activities/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://bcnpassofficial.com/es/itinerary/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
