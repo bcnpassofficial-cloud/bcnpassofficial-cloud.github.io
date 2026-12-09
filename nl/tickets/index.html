@@ -32,7 +32,7 @@
 <meta name="twitter:description" content="Officiële ticketlinks voor de top-attracties van Barcelona: Gaudí-locaties, musea, shows, sport en activiteiten, plus festivals en kerstmarkten.">
 <meta name="twitter:image" content="https://bcnpassofficial.com/images/og-image.png">
 <link rel="icon" href="/images/logo-icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/css/style.css?v=11">
+<link rel="stylesheet" href="/css/style.css?v=15">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -253,6 +253,7 @@
       <a class="nav-btn active" href="/nl/tickets/">Attracties</a>
       <a class="nav-btn" href="/nl/day-trips/">Dagtrips</a>
       <a class="nav-btn" href="/nl/itinerary/">Reisplan</a>
+      <a class="nav-btn" href="/nl/activities/">Activiteiten</a>
       <a class="nav-btn" href="/nl/feedback/">Feedback</a>
           <div class="lang-switch">
         <button type="button" class="lang-switch__toggle" id="langToggle" aria-haspopup="true" aria-expanded="false" title="Bekijk deze pagina in een andere taal">
@@ -285,12 +286,7 @@
       <h1>Officiële tickets voor attracties in Barcelona</h1>
       <p>Kies een categorie en tik door naar de officiële boekingspagina van de attractie zelf.</p>
     </div>
-    <p class="affiliate-note">De gevulde knoppen gaan naar de officiële site. Knoppen met alleen een rand, <strong>“Boek via onze partner”</strong>, zijn <strong>partnerlinks</strong> — als je daar een tour of ticket boekt, ontvangen wij mogelijk een kleine commissie, zonder extra kosten voor jou. <a href="/nl/disclosure/">Hoe dit werkt</a></p>
-
-    <div class="ticket-search">
-      <input type="search" id="ticketSearch" placeholder="Zoek plekken — bijv. Sagrada Família, dierentuin, metro…" aria-label="Zoek plekken" autocomplete="off">
-      <p class="ticket-noresults" id="ticketNoResults" hidden>Geen plekken gevonden — probeer een ander woord.</p>
-    </div>
+    <p class="affiliate-note">De gevulde knoppen gaan naar de officiële site. Knoppen met alleen een rand, <strong>“Boek via onze partner”</strong>, zijn <strong>partnerlinks</strong> — wij ontvangen mogelijk een commissie, zonder extra kosten voor jou. <a href="/nl/disclosure/">Hoe dit werkt</a></p>
 
     <div class="cat-nav">
       <button class="cat-btn active" data-cat="gaudi">Gaudí &amp; Modernisme</button>
@@ -300,8 +296,12 @@
       <button class="cat-btn" data-cat="events">Evenementen &amp; festivals</button>
       <button class="cat-btn" data-cat="sports">Sport</button>
       <button class="cat-btn" data-cat="transport">Vervoer</button>
-      <button class="cat-btn" data-cat="activities">Activiteiten</button>
       <button class="cat-btn" data-cat="combined">Combinatiepas</button>
+    </div>
+
+    <div class="ticket-search">
+      <input type="search" id="ticketSearch" placeholder="Zoek plekken — bijv. Sagrada Família, dierentuin, metro…" aria-label="Zoek plekken" autocomplete="off">
+      <p class="ticket-noresults" id="ticketNoResults" hidden>Geen plekken gevonden — probeer een ander woord.</p>
     </div>
 
     <!-- Gaudí landmarks -->
@@ -319,7 +319,6 @@
           <h4>Sagrada Família</h4>
           <p>Gaudí's onvoltooide basiliek en het meest iconische oriëntatiepunt van Barcelona, nu de hoogste kerk ter wereld.</p>
           <a class="btn btn-primary" href="https://sagradafamilia.org/en/tickets" target="_blank" rel="noopener">Boek officiële tickets →</a>
-          <span class="save-badge small">Bespaar tot €14 vergeleken met de prijzen van doorverkopers</span>
 <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Sagrada+Familia&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_sagrada_familia" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
         </div>
         <div class="ticket-card">
@@ -327,7 +326,6 @@
           <h4>Casa Batlló</h4>
           <p>Een dak met drakenrug en balkons als botten maken dit Gaudí's meest theatrale gevel.</p>
           <a class="btn btn-primary" href="https://www.casabatllo.es/en/online-tickets/" target="_blank" rel="noopener">Boek officiële tickets →</a>
-          <span class="save-badge small">Bespaar ~€6 vergeleken met de prijzen van doorverkopers</span>
 <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Casa+Batllo&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_casa_batllo" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
         </div>
         <div class="ticket-card">
@@ -349,7 +347,6 @@
           <h4>Park Güell</h4>
           <p>Gaudí's grillige openbare park, beroemd om het mozaïekterras, de trencadís-salamander en het uitzicht over de stad.</p>
           <a class="btn btn-primary" href="https://parkguell.barcelona/en/buy-tickets" target="_blank" rel="noopener">Boek officiële tickets →</a>
-          <span class="save-badge small">Bespaar €2–€5 vergeleken met de prijzen van doorverkopers</span>
 <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Park+Guell&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_park_guell" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
         </div>
         <div class="ticket-card">
@@ -618,7 +615,7 @@
         </div>
       
       </div>
-      <p class="pass-pointer">Op zoek naar een boottocht door de haven? Zie <a href="#" onclick="goToCategory('activities'); return false;">Activiteiten</a>.</p>
+      <p class="pass-pointer">Op zoek naar een boottocht door de haven? Zie <a href="/nl/activities/#water">Activiteiten</a>.</p>
           <p class="pass-pointer">Bezoek je 3 of meer gezinsattracties? <a href="#" onclick="goToCombinedPass(); return false;">Bekijk ons gedeelte Combinatiepas voor een gezinskaart voor meerdere attracties →</a></p>
           <p class="pass-pointer">Reis je met een kleintje? Controleer vóór het boeken op de officiële pagina van elke attractie de toegang voor kinderwagens, verschoonfaciliteiten en leeftijdsgebonden ticketregels.</p>
     </div>
@@ -722,7 +719,7 @@
         <div class="ticket-card">
           <div class="dot">4</div>
           <h4>Kerstmarkten rond Barcelona</h4>
-          <p>Veel plaatsen houden hun eigen kerstmarkt – in 2026 bijvoorbeeld Sant Cugat (27 nov–24 dec), Sabadell (27 nov–22 dec), Mataró (27 nov–23 dec) en de Fira del Gall in Vilafranca del Penedès (19–20 dec). Zie de kaart van Catalaanse kerstmarkten.</p>
+          <p>Veel plaatsen hebben hun eigen kerstmarkten — bijv. Sant Cugat (27 nov–24 dec), Sabadell (27 nov–22 dec), Mataró (27 nov–23 dec). Bekijk de kaart van Catalaanse kerstmarkten.</p>
           <a class="btn btn-primary" href="https://www.socpetit.cat/nadal2026/" target="_blank" rel="noopener">Meer info →</a>
         </div>
 <div class="ticket-card">
@@ -944,165 +941,7 @@
     </div>
 
     <!-- Activities -->
-    <div class="cat-panel" id="cat-activities">
-      <div class="cat-banner">
-        <img src="/images/illustration-casa-batllo.svg" alt="Activiteiten in Barcelona">
-        <div>
-          <h3>Activiteiten</h3>
-          <p>Padelbanen, sportwagenverhuur en boottochten rond Barcelona.</p>
-        </div>
-      </div>
-
-      <div class="disclaimer-box">
-        Deze activiteiten worden aangeboden door externe bedrijven. Wij doen geen aanbevelingen en geven geen goedkeuring — de onderstaande links zijn alleen voor je gemak, en elke boeking verloopt rechtstreeks via de aanbieder. Kaarten met het label <strong>Partnerlink</strong> boek je via onze partner; wij ontvangen mogelijk een kleine commissie, zonder extra kosten voor jou.
-      </div>
-
-            <h4 class="subcat-heading">Tours &amp; ervaringen via onze partner</h4>
-      <p class="subcat-intro">Rondleidingen, proeverijen en activiteiten die je via onze partner kunt boeken. Controleer op de boekingspagina de groepsgrootte, taal, het verzamelpunt en wat er is inbegrepen — en volg na het boeken de instructies van de partner.</p>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>Tapas- &amp; foodtours</h4>
-          <p>Proef je een weg door de markten, tapasbars en straatjes van de oude stad van Barcelona met een lokale gids.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+tapas+food+tour&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_tapas_food_tour" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">2</div>
-          <h4>Paella- &amp; kookworkshops</h4>
-          <p>Doe boodschappen op de markt en kook een Catalaanse maaltijd met een chef — een praktische manier om de lokale keuken te leren kennen.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+paella+cooking+class&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_paella_cooking_class" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">3</div>
-          <h4>Flamencoshows</h4>
-          <p>Flamencoshows in de avond op kleine, sfeervolle locaties, sommige met diner of tapas inbegrepen.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=flamenco+show+Barcelona&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_flamenco_show_barcelona" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">4</div>
-          <h4>Gotische Wijk- &amp; wandeltours door de oude stad</h4>
-          <p>Wandelingen met gids door de Gotische Wijk, El Born en de Romeinse en middeleeuwse lagen van de oude stad.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+Gothic+Quarter+walking+tour&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_gothic_quarter_walking_tour" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">5</div>
-          <h4>Fiets- &amp; e-biketours</h4>
-          <p>Verken de kust, de Gaudí-bezienswaardigheden en de oude stad op twee wielen met een gids — met een e-bike zijn de heuvels geen probleem.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+bike+tour&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_bike_tour" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">6</div>
-          <h4>Zeil- &amp; catamarantochten</h4>
-          <p>Zeiltochten van een halve dag of in de avond langs de kust, vaak met drankjes aan boord en tijd om te zwemmen.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+sailing+catamaran+cruise&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_sailing_catamaran_cruise" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">7</div>
-          <h4>Zonsondergangtochten &amp; -tours</h4>
-          <p>Zie de stad en de kustlijn in het gouden uur vanaf een boot of een uitkijkpunt.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+sunset+cruise&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_sunset_cruise" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">8</div>
-          <h4>Kajak &amp; suppen</h4>
-          <p>Actieve watersessies langs de kust van Barcelona, voor beginners en ervaren peddelaars.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+kayak+paddle+board&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_kayak_paddle_board" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">9</div>
-          <h4>Wijn- &amp; cavaproeverijen</h4>
-          <p>Proeverijen in de stad en bezoeken aan wijnhuizen in de regio Penedès, vlak buiten Barcelona.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+wine+tasting&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_wine_tasting" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">10</div>
-          <h4>Nacht- &amp; spookwandelingen</h4>
-          <p>Wandelingen door de oude stad na zonsondergang, met verhalen over legendes, mysteries en verborgen hoekjes.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+night+tour&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_night_tour" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">11</div>
-          <h4>Hop-on-hop-offbustours</h4>
-          <p>Flexibele sightseeingbussen langs de belangrijkste bezienswaardigheden, met audiogids en dagticket.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+hop-on+hop-off+bus&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_hop_on_hop_off_bus" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">12</div>
-          <h4>Ballon- &amp; helikoptervluchten</h4>
-          <p>Zie Catalonië van bovenaf — schilderachtige ballonvaarten en helikoptervluchten over de kust en het platteland.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+hot+air+balloon+helicopter&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_hot_air_balloon_helicopter" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">13</div>
-          <h4>Verborgen parels &amp; gezinsvriendelijke tours</h4>
-          <p>Tours met kleinere groepen buiten de gebaande paden, plus opties speciaal voor kinderen en gezinnen.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+hidden+gems+tour&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_hidden_gems_tour" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
-        </div>
-        <div class="ticket-card" data-hide-after="2027-01-06">
-          <div class="dot">14</div>
-          <h4>Kerstverlichting &amp; kersttours</h4>
-          <p>Avondtours langs de kerstverlichting, markten en feestelijke tradities. Alleen zichtbaar tijdens de feestdagen.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+Christmas+lights+tour&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_christmas_lights_tour" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
-        </div>
-      </div>
-
-<h4 class="subcat-heading">Padelbaan boeken</h4>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>Fairplay Padel Club</h4>
-          <p>Padelbanen in Barcelona — check de beschikbaarheid en boek een baan rechtstreeks bij de club.</p>
-          <a class="btn btn-primary" href="https://www.fairplaypadel.com/" target="_blank" rel="noopener">Boeken &amp; info →</a>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">2</div>
-          <h4>Vall Parc Padel &amp; Tennis Club</h4>
-          <p>Padel- en tennisbanen in Barcelona, met online reserveren voor leden en bezoekers.</p>
-          <a class="btn btn-primary" href="https://www.vallparc.com/" target="_blank" rel="noopener">Boeken →</a>
-        </div>
-      </div>
-
-      <h4 class="subcat-heading">Sportwagen boeken</h4>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>Rent Bull Barcelona</h4>
-          <p>Huur een Ferrari, Lamborghini, Porsche of een andere supercar voor een rit door Barcelona.</p>
-          <a class="btn btn-primary" href="https://rentbull.es/" target="_blank" rel="noopener">Boeken &amp; info →</a>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">2</div>
-          <h4>RentLuxeCar — Barcelona</h4>
-          <p>Verhuur van luxe auto's en sportwagens met een ophaallocatie in Barcelona.</p>
-          <a class="btn btn-primary" href="https://rentluxecar.com/location/barcelona" target="_blank" rel="noopener">Boeken &amp; info →</a>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">3</div>
-          <h4>Drive Me Barcelona — Circuits</h4>
-          <p>Circuitrijervaringen in sportwagens in de stijl van een trackday, vlak bij Barcelona.</p>
-          <a class="btn btn-primary" href="https://www.drivemebarcelona.com/circuits/" target="_blank" rel="noopener">Boeken &amp; info →</a>
-        </div>
-      </div>
-
-      <h4 class="subcat-heading">Boot boeken</h4>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>Las Golondrinas — Haven &amp; kustlijn (60 min)</h4>
-          <p>Een boottocht van 60 minuten langs de haven en kustlijn van Barcelona, rechtstreeks bij de aanbieder.</p>
-          <a class="btn btn-primary" href="https://lasgolondrinas.com/en/tour/puerto-y-litoral-60-min" target="_blank" rel="noopener">Boeken &amp; info →</a>
-<div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+boat+tour&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_barcelona_boat_tour" target="_blank" rel="sponsored noopener">Boek via onze partner ↗</a><span class="partner-tag">Partnerlink</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">2</div>
-          <h4>Las Golondrinas — Tickets (via This Is Barcelona)</h4>
-          <p>Dezelfde boottocht van Las Golondrinas langs haven en kustlijn, te boeken via deze ticketpartner.</p>
-          <a class="btn btn-primary" href="https://thisisbarcelona.com/tickets/las-golondrinas-barcelona" target="_blank" rel="noopener">Boeken &amp; info →</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Combined Pass -->
+        <!-- Combined Pass -->
     <div class="cat-panel" id="cat-combined">
       <div class="cat-banner">
         <img src="/images/illustration-combined-pass.svg" alt="Combinatiepassen voor meerdere attracties in Barcelona">
@@ -1168,6 +1007,7 @@
       <a href="/nl/tickets/">Attracties</a>
       <a href="/nl/day-trips/">Dagtrips</a>
       <a href="/nl/itinerary/">Reisplan</a>
+      <a href="/nl/activities/">Activiteiten</a>
       <a href="/nl/savings/">Besparen</a>
       <a href="/nl/disclosure/">Transparantie</a>
       <a href="/nl/feedback/">Feedback</a>
@@ -1180,7 +1020,7 @@
 </footer>
 
 <script src="/js/expiry.js" defer></script>
-<script src="/js/script.js?v=8"></script>
+<script src="/js/script.js?v=10"></script>
 <script src="/js/analytics.js" defer></script>
 </body>
 </html>

@@ -32,7 +32,7 @@
 <meta name="twitter:description" content="Liens de billetterie officiels des grandes attractions de Barcelone : sites de Gaudí, musées, spectacles, sport et activités, festivals et marchés de Noël.">
 <meta name="twitter:image" content="https://bcnpassofficial.com/images/og-image.png">
 <link rel="icon" href="/images/logo-icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/css/style.css?v=11">
+<link rel="stylesheet" href="/css/style.css?v=15">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -253,6 +253,7 @@
       <a class="nav-btn active" href="/fr/tickets/">Attractions</a>
       <a class="nav-btn" href="/fr/day-trips/">Excursions</a>
       <a class="nav-btn" href="/fr/itinerary/">Itinéraire</a>
+      <a class="nav-btn" href="/fr/activities/">Activités</a>
       <a class="nav-btn" href="/fr/feedback/">Avis</a>
           <div class="lang-switch">
         <button type="button" class="lang-switch__toggle" id="langToggle" aria-haspopup="true" aria-expanded="false" title="Voir cette page dans une autre langue">
@@ -285,12 +286,7 @@
       <h1>Billets officiels des attractions de Barcelone</h1>
       <p>Choisissez une catégorie, puis accédez directement à la page de réservation officielle de l’attraction.</p>
     </div>
-    <p class="affiliate-note">Les boutons pleins mènent au site officiel. Les boutons à contour <strong>« Réserver via notre partenaire »</strong> sont des <strong>liens partenaires</strong> — si vous y réservez une visite ou un billet, nous pouvons percevoir une petite commission, sans frais supplémentaires pour vous. <a href="/fr/disclosure/">Comment ça marche</a></p>
-
-    <div class="ticket-search">
-      <input type="search" id="ticketSearch" placeholder="Rechercher un lieu, p. ex. Sagrada Família, zoo, métro…" aria-label="Rechercher un lieu" autocomplete="off">
-      <p class="ticket-noresults" id="ticketNoResults" hidden>Aucun lieu trouvé — essayez un autre mot.</p>
-    </div>
+    <p class="affiliate-note">Les boutons pleins mènent au site officiel. Les boutons à contour <strong>« Réserver via notre partenaire »</strong> sont des <strong>liens partenaires</strong> — nous pouvons percevoir une commission, sans frais supplémentaires pour vous. <a href="/fr/disclosure/">Comment ça marche</a></p>
 
     <div class="cat-nav">
       <button class="cat-btn active" data-cat="gaudi">Gaudí &amp; Modernisme</button>
@@ -300,8 +296,12 @@
       <button class="cat-btn" data-cat="events">Événements &amp; festivals</button>
       <button class="cat-btn" data-cat="sports">Sport</button>
       <button class="cat-btn" data-cat="transport">Transports</button>
-      <button class="cat-btn" data-cat="activities">Activités</button>
       <button class="cat-btn" data-cat="combined">Pass combiné</button>
+    </div>
+
+    <div class="ticket-search">
+      <input type="search" id="ticketSearch" placeholder="Rechercher un lieu, p. ex. Sagrada Família, zoo, métro…" aria-label="Rechercher un lieu" autocomplete="off">
+      <p class="ticket-noresults" id="ticketNoResults" hidden>Aucun lieu trouvé — essayez un autre mot.</p>
     </div>
 
     <!-- Gaudí landmarks -->
@@ -319,7 +319,6 @@
           <h4>Sagrada Família</h4>
           <p>La basilique inachevée de Gaudí et le monument le plus emblématique de Barcelone, désormais la plus haute église du monde.</p>
           <a class="btn btn-primary" href="https://sagradafamilia.org/en/tickets" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-          <span class="save-badge small">Économisez jusqu’à 14 € par rapport aux prix des revendeurs</span>
 <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Sagrada+Familia&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_sagrada_familia" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
         </div>
         <div class="ticket-card">
@@ -327,7 +326,6 @@
           <h4>Casa Batlló</h4>
           <p>Un toit en dos de dragon et des balcons en forme d’os font de cette façade la plus théâtrale de Gaudí.</p>
           <a class="btn btn-primary" href="https://www.casabatllo.es/en/online-tickets/" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-          <span class="save-badge small">Économisez ~6 € par rapport aux prix des revendeurs</span>
 <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Casa+Batllo&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_casa_batllo" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
         </div>
         <div class="ticket-card">
@@ -349,7 +347,6 @@
           <h4>Park Güell</h4>
           <p>Le parc public fantaisiste de Gaudí, célèbre pour sa terrasse en mosaïque, sa salamandre en trencadís et ses vues sur la ville.</p>
           <a class="btn btn-primary" href="https://parkguell.barcelona/en/buy-tickets" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-          <span class="save-badge small">Économisez 2 à 5 € par rapport aux prix des revendeurs</span>
 <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Park+Guell&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_park_guell" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
         </div>
         <div class="ticket-card">
@@ -618,7 +615,7 @@
         </div>
       
       </div>
-      <p class="pass-pointer">Vous cherchez une balade en bateau dans le port ? Voir <a href="#" onclick="goToCategory('activities'); return false;">Activités</a>.</p>
+      <p class="pass-pointer">Vous cherchez une balade en bateau dans le port ? Voir <a href="/fr/activities/#water">Activités</a>.</p>
           <p class="pass-pointer">Vous visitez 3 attractions familiales ou plus ? <a href="#" onclick="goToCombinedPass(); return false;">Consultez notre section Pass combiné pour une carte famille multi-attractions →</a></p>
           <p class="pass-pointer">Vous voyagez avec un tout-petit ? Avant de réserver, consultez la page officielle de chaque attraction : accès poussette, espaces change bébé et tarifs selon l’âge.</p>
     </div>
@@ -722,7 +719,7 @@
         <div class="ticket-card">
           <div class="dot">4</div>
           <h4>Marchés de Noël près de Barcelone</h4>
-          <p>De nombreuses communes organisent leur propre foire de Noël ; en 2026, par exemple, Sant Cugat (27 nov.–24 déc.), Sabadell (27 nov.–22 déc.), Mataró (27 nov.–23 déc.) et la Fira del Gall à Vilafranca del Penedès (19–20 déc.). Voir la carte des foires de Noël de Catalogne.</p>
+          <p>De nombreuses villes organisent leurs propres marchés — p. ex. Sant Cugat (27 nov.–24 déc.), Sabadell (27 nov.–22 déc.), Mataró (27 nov.–23 déc.). Voir la carte des marchés de Noël catalans.</p>
           <a class="btn btn-primary" href="https://www.socpetit.cat/nadal2026/" target="_blank" rel="noopener">Plus d’infos →</a>
         </div>
 <div class="ticket-card">
@@ -944,165 +941,7 @@
     </div>
 
     <!-- Activities -->
-    <div class="cat-panel" id="cat-activities">
-      <div class="cat-banner">
-        <img src="/images/illustration-casa-batllo.svg" alt="Activités à Barcelone">
-        <div>
-          <h3>Activités</h3>
-          <p>Terrains de padel, locations de voitures de sport et sorties en bateau autour de Barcelone.</p>
-        </div>
-      </div>
-
-      <div class="disclaimer-box">
-        Ces activités sont proposées par des sociétés tierces. Nous ne faisons aucune recommandation ni aucun parrainage — les liens ci-dessous sont fournis à titre indicatif, et toute réservation se fait directement auprès du prestataire. Les cartes marquées <strong>Lien partenaire</strong> se réservent via notre partenaire ; nous pouvons percevoir une petite commission, sans frais supplémentaires pour vous.
-      </div>
-
-            <h4 class="subcat-heading">Visites &amp; expériences avec notre partenaire</h4>
-      <p class="subcat-intro">Visites guidées, dégustations et activités que vous pouvez réserver via notre partenaire. Vérifiez la taille du groupe, la langue, le point de rendez-vous et les prestations incluses sur la page de réservation — et suivez les instructions du partenaire une fois votre réservation effectuée.</p>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>Tours de tapas &amp; visites gourmandes</h4>
-          <p>Goûtez Barcelone au fil des marchés, des bars à tapas et des ruelles de la vieille ville avec un guide local.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+tapas+food+tour&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_tapas_food_tour" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">2</div>
-          <h4>Cours de paella &amp; de cuisine</h4>
-          <p>Faites votre marché et cuisinez un repas catalan avec un chef — une façon concrète de découvrir la cuisine locale.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+paella+cooking+class&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_paella_cooking_class" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">3</div>
-          <h4>Spectacles de flamenco</h4>
-          <p>Spectacles de flamenco en soirée dans de petites salles pleines d’atmosphère, certains avec dîner ou tapas inclus.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=flamenco+show+Barcelona&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_flamenco_show_barcelona" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">4</div>
-          <h4>Visites à pied du quartier gothique &amp; de la vieille ville</h4>
-          <p>Balades guidées dans le quartier gothique, El Born et les strates romaines et médiévales de la vieille ville.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+Gothic+Quarter+walking+tour&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_gothic_quarter_walking_tour" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">5</div>
-          <h4>Visites à vélo &amp; à vélo électrique</h4>
-          <p>Découvrez le front de mer, les sites de Gaudí et la vieille ville à deux roues avec un guide — le vélo électrique rend les côtes faciles.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+bike+tour&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_bike_tour" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">6</div>
-          <h4>Croisières à la voile &amp; en catamaran</h4>
-          <p>Sorties en mer d’une demi-journée ou en soirée le long de la côte, souvent avec boissons à bord et temps pour se baigner.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+sailing+catamaran+cruise&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_sailing_catamaran_cruise" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">7</div>
-          <h4>Croisières &amp; visites au coucher du soleil</h4>
-          <p>Admirez la ville et le littoral à l’heure dorée, depuis un bateau ou un point de vue.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+sunset+cruise&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_sunset_cruise" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">8</div>
-          <h4>Kayak &amp; paddle</h4>
-          <p>Sorties nautiques sportives le long de la côte de Barcelone, pour débutants comme pour pagayeurs confirmés.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+kayak+paddle+board&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_kayak_paddle_board" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">9</div>
-          <h4>Dégustations de vin &amp; de cava</h4>
-          <p>Dégustations en ville et visites de caves dans la région du Penedès, aux portes de Barcelone.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+wine+tasting&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_wine_tasting" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">10</div>
-          <h4>Visites nocturnes &amp; de fantômes</h4>
-          <p>Balades nocturnes dans la vieille ville, avec légendes, mystères et recoins cachés.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+night+tour&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_night_tour" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">11</div>
-          <h4>Bus touristiques à arrêts multiples</h4>
-          <p>Bus touristiques flexibles reliant les principaux monuments, avec audioguides et billet valable une journée.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+hop-on+hop-off+bus&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_hop_on_hop_off_bus" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">12</div>
-          <h4>Vols en montgolfière &amp; en hélicoptère</h4>
-          <p>Découvrez la Catalogne vu du ciel — vols panoramiques en montgolfière et en hélicoptère au-dessus de la côte et de la campagne.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+hot+air+balloon+helicopter&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_hot_air_balloon_helicopter" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">13</div>
-          <h4>Lieux insolites &amp; visites en famille</h4>
-          <p>Visites en petits groupes hors des sentiers battus, ainsi que des formules pensées pour les enfants et les familles.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+hidden+gems+tour&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_hidden_gems_tour" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
-        </div>
-        <div class="ticket-card" data-hide-after="2027-01-06">
-          <div class="dot">14</div>
-          <h4>Illuminations de Noël &amp; visites festives</h4>
-          <p>Visites en soirée des illuminations de Noël, des marchés et des traditions des fêtes. Affiché uniquement pendant la période des fêtes.</p>
-          <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+Christmas+lights+tour&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_act_barcelona_christmas_lights_tour" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
-        </div>
-      </div>
-
-<h4 class="subcat-heading">Réservation de terrains de padel</h4>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>Fairplay Padel Club</h4>
-          <p>Terrains de padel à Barcelone — vérifiez les disponibilités et réservez un terrain directement auprès du club.</p>
-          <a class="btn btn-primary" href="https://www.fairplaypadel.com/" target="_blank" rel="noopener">Réservation &amp; infos →</a>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">2</div>
-          <h4>Vall Parc Padel &amp; Tennis Club</h4>
-          <p>Terrains de padel et de tennis à Barcelone, avec réservation en ligne pour les membres et les visiteurs.</p>
-          <a class="btn btn-primary" href="https://www.vallparc.com/" target="_blank" rel="noopener">Réservation →</a>
-        </div>
-      </div>
-
-      <h4 class="subcat-heading">Réservation de voitures de sport</h4>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>Rent Bull Barcelona</h4>
-          <p>Louez une Ferrari, une Lamborghini, une Porsche ou une autre supercar pour rouler dans Barcelone.</p>
-          <a class="btn btn-primary" href="https://rentbull.es/" target="_blank" rel="noopener">Réservation &amp; infos →</a>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">2</div>
-          <h4>RentLuxeCar — Barcelona</h4>
-          <p>Location de voitures de luxe et de sport avec un point de retrait à Barcelone.</p>
-          <a class="btn btn-primary" href="https://rentluxecar.com/location/barcelona" target="_blank" rel="noopener">Réservation &amp; infos →</a>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">3</div>
-          <h4>Drive Me Barcelona — Circuits</h4>
-          <p>Expériences de conduite sur circuit en voitures de sport, à proximité de Barcelone.</p>
-          <a class="btn btn-primary" href="https://www.drivemebarcelona.com/circuits/" target="_blank" rel="noopener">Réservation &amp; infos →</a>
-        </div>
-      </div>
-
-      <h4 class="subcat-heading">Réservation de bateau</h4>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>Las Golondrinas — Port &amp; littoral (60 min)</h4>
-          <p>Une balade en bateau de 60 minutes autour du port et du littoral de Barcelone, directement auprès de l’opérateur.</p>
-          <a class="btn btn-primary" href="https://lasgolondrinas.com/en/tour/puerto-y-litoral-60-min" target="_blank" rel="noopener">Réservation &amp; infos →</a>
-<div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+boat+tour&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_barcelona_boat_tour" target="_blank" rel="sponsored noopener">Réserver via notre partenaire ↗</a><span class="partner-tag">Lien partenaire</span></div>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">2</div>
-          <h4>Las Golondrinas — Billets (via This Is Barcelona)</h4>
-          <p>La même excursion en bateau Las Golondrinas autour du port et du littoral, réservable via ce partenaire de billetterie.</p>
-          <a class="btn btn-primary" href="https://thisisbarcelona.com/tickets/las-golondrinas-barcelona" target="_blank" rel="noopener">Réservation &amp; infos →</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Combined Pass -->
+        <!-- Combined Pass -->
     <div class="cat-panel" id="cat-combined">
       <div class="cat-banner">
         <img src="/images/illustration-combined-pass.svg" alt="Pass combinés multi-attractions pour Barcelone">
@@ -1168,6 +1007,7 @@
       <a href="/fr/tickets/">Attractions</a>
       <a href="/fr/day-trips/">Excursions</a>
       <a href="/fr/itinerary/">Itinéraire</a>
+      <a href="/fr/activities/">Activités</a>
       <a href="/fr/savings/">Économies</a>
       <a href="/fr/disclosure/">Transparence</a>
       <a href="/fr/feedback/">Avis</a>
@@ -1180,7 +1020,7 @@
 </footer>
 
 <script src="/js/expiry.js" defer></script>
-<script src="/js/script.js?v=8"></script>
+<script src="/js/script.js?v=10"></script>
 <script src="/js/analytics.js" defer></script>
 </body>
 </html>
