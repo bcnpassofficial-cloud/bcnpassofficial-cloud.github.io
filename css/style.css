@@ -273,7 +273,7 @@ button{font-family:var(--font-body);cursor:pointer;}
   border-radius:14px;
   flex-shrink:0;
 }
-.cat-banner h3{font-size:22px;margin-bottom:6px;}
+.cat-banner h3,.cat-banner h1{font-size:22px;margin-bottom:6px;}
 .cat-banner p{font-size:14.5px;margin:0;}
 
 .ticket-grid{
@@ -989,8 +989,6 @@ button{font-family:var(--font-body);cursor:pointer;}
 .sticker-info{display:block;margin:3px 0 0;font-size:13px;font-weight:600;color:var(--teal);text-decoration:none;}
 .sticker-info:hover,.sticker-info:focus{text-decoration:underline;}
 .sticker-about{display:block;margin:3px 0 4px;font-size:13px;line-height:1.45;color:var(--text-secondary);}
-.act-section .xmas-sticker{margin-top:6px;}
-.act-section .events-seo{margin:18px 0 18px 19px;}
 
 /* ---------- Affiliate / partner links ---------- */
 .partner-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;}
