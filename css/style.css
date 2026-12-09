@@ -988,6 +988,9 @@ button{font-family:var(--font-body);cursor:pointer;}
 @media (max-width:640px){.xmas-sticker.fairs-sticker{transform:none;}}
 .sticker-info{display:block;margin:3px 0 0;font-size:13px;font-weight:600;color:var(--teal);text-decoration:none;}
 .sticker-info:hover,.sticker-info:focus{text-decoration:underline;}
+.sticker-about{display:block;margin:3px 0 4px;font-size:13px;line-height:1.45;color:var(--text-secondary);}
+.act-section .xmas-sticker{margin-top:6px;}
+.act-section .events-seo{margin:18px 0 18px 19px;}
 
 /* ---------- Affiliate / partner links ---------- */
 .partner-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;}
