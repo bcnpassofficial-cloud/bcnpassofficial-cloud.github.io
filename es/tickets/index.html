@@ -55,6 +55,7 @@
 <a class="nav-btn" href="/es/itinerary/">Itinerario</a>
       <a class="nav-btn" href="/es/activities/">Actividades</a>
       <a class="nav-btn" href="/es/events/">Eventos y festivales</a>
+      <a class="nav-btn" href="/es/city-pass/">City Pass</a>
 <a class="nav-btn" href="/es/feedback/">Sugerencias</a>
 <div class="lang-switch">
 <button type="button" class="lang-switch__toggle" id="langToggle" aria-haspopup="true" aria-expanded="false" title="Ver esta página en otro idioma"><svg class="lang-switch__globe" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 4 6 4 9s-1.5 6.3-4 9c-2.5-2.7-4-6-4-9s1.5-6.3 4-9z"/></svg><span class="lang-switch__current">Español</span><svg class="lang-switch__chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -89,7 +90,6 @@
       <button class="cat-btn" data-cat="shows">Espectáculos y ocio nocturno</button>
 <button class="cat-btn" data-cat="sports">Deporte</button>
 <button class="cat-btn" data-cat="transport">Transporte</button>
-<button class="cat-btn" data-cat="combined">Pases combinados</button>
 </div>
 
     <div class="ticket-search">
@@ -327,7 +327,7 @@
 <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Poble+Espanyol&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_poble_espanyol" target="_blank" rel="sponsored noopener">Reservar con nuestro socio ↗</a><span class="partner-tag">Enlace de socio</span></div>
 </div>
       </div>
-<p class="pass-pointer">¿Vas a visitar 3 museos o más? <a href="#" onclick="goToCombinedPass(); return false;">Consulta nuestra sección de pases combinados para un pase multi-museo →</a></p>
+<p class="pass-pointer">¿Vas a visitar 3 museos o más? <a href="/es/city-pass/">Consulta nuestra sección de pases combinados para un pase multi-museo →</a></p>
 </div>
 
     <!-- Views & Sightseeing -->
@@ -406,7 +406,7 @@
 </div>
       </div>
       <p class="pass-pointer">¿Buscas un paseo en barco por el puerto? Consulta <a href="/es/activities/#water">Actividades</a>.</p>
-    <p class="pass-pointer">¿Vas a visitar 3 atracciones familiares o más? <a href="#" onclick="goToCombinedPass(); return false;">Consulta nuestra sección de pases combinados para una tarjeta familiar multi-atracción →</a></p>
+    <p class="pass-pointer">¿Vas a visitar 3 atracciones familiares o más? <a href="/es/city-pass/">Consulta nuestra sección de pases combinados para una tarjeta familiar multi-atracción →</a></p>
       <p class="pass-pointer">¿Viajas con un peque? Antes de reservar, consulta la página oficial de cada atracción para ver el acceso con cochecito, los cambiadores de bebé y las condiciones de entrada por edad.</p>
     </div>
 
@@ -531,7 +531,7 @@
 <a class="btn btn-primary" href="https://www.tmb.cat/en/barcelona-fares-metro-bus" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
 </div>
 </div>
-<p class="pass-pointer">¿Vas a usar el metro, el autobús, el tranvía, los trenes de cercanías y el funicular de Montjuïc durante varios días? <a href="#" onclick="goToCombinedPass(); return false;">Consulta nuestra sección de pases combinados para la City Travel Card de uso ilimitado →</a></p>
+<p class="pass-pointer">¿Vas a usar el metro, el autobús, el tranvía, los trenes de cercanías y el funicular de Montjuïc durante varios días? <a href="/es/city-pass/">Consulta nuestra sección de pases combinados para la City Travel Card de uso ilimitado →</a></p>
 <h4 class="subcat-heading">Taxi</h4>
 <div class="ticket-grid">
 <div class="ticket-card">
@@ -643,49 +643,6 @@
       </div>
 </div>
 <!-- Combined Pass -->
-<div class="cat-panel" id="cat-combined">
-<div class="cat-banner">
-<img alt="Combined multi-attraction passes for Barcelona" src="/images/illustration-combined-pass.svg"/>
-<div>
-<h3>Pases combinados</h3>
-<p>Auténticos pases oficiales multi-atracción y de varios días — nunca un paquete de un revendedor privado. Salen a cuenta si vas a visitar varias paradas en un mismo viaje.</p>
-</div>
-</div>
-<div class="ticket-grid">
-<div class="ticket-card pass-teal">
-<div class="dot">1</div>
-<h4>Pase de 6 museos</h4>
-<p>Una sola entrada oficial para visitar seis de los principales museos de arte de Barcelona, incluidos el Museo Picasso y el MNAC, ambos ya presentes en esta web. Se amortiza a partir de 3 museos visitados.</p>
-<a class="btn btn-primary" href="https://articketbcn.org" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-<div class="ticket-card pass-coral">
-<div class="dot">2</div>
-<h4>Tarjeta de atracciones familiares</h4>
-<p>Emitida directamente por el organismo oficial de turismo de Barcelona. Incluye entrada gratuita al Zoo, el Tibidabo, CosmoCaixa y el Aquàrium, además de transporte público ilimitado, durante 72 a 120 horas.</p>
-<a class="btn btn-primary" href="https://bcnshop.barcelonaturisme.com/shopv3/en/product/27675/barcelona-card-family.html" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-<div class="ticket-card pass-amber">
-<div class="dot">3</div>
-<h4>City Travel Card</h4>
-<p>El abono oficial de transporte público, emitido por el propio operador de transporte de la ciudad — metro, autobús, tranvía y trenes de cercanías ilimitados, incluida la conexión con el aeropuerto, durante 24 a 120 horas.</p>
-<a class="btn btn-primary" href="https://www.tmb.cat/en/barcelona-fares-metro-bus/tickets-visit-barcelona/barcelona-travel-card-hola-bcn" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-<div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Hola+Barcelona+travel+card&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_hola_barcelona_travel_card" target="_blank" rel="sponsored noopener">Reservar con nuestro socio ↗</a><span class="partner-tag">Enlace de socio</span></div>
-</div>
-<div class="ticket-card pass-teal">
-<div class="dot">4</div>
-<h4>Barcino Sacra Card</h4>
-<p>Emitida directamente por la Catedral de Barcelona, esta tarjeta incluye los lugares religiosos históricos de la ciudad — entre ellos la Catedral y Santa Maria del Mar — dentro de un mismo periodo de validez.</p>
-<a class="btn btn-primary" href="https://tickets.catedralbcn.org/en" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-        <div class="ticket-card pass-coral">
-          <div class="dot">5</div>
-          <h4>Barcelona Card</h4>
-          <p>Emitida por el organismo oficial de turismo de Barcelona: transporte público ilimitado y entrada gratuita o con descuento a muchos museos y atracciones, durante 72 a 120 horas.</p>
-          <a class="btn btn-primary" href="https://bcnshop.barcelonaturisme.com/shopv3/en/" target="_blank" rel="noopener">Reservar entradas oficiales →</a>
-<div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+Card&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_barcelona_card" target="_blank" rel="sponsored noopener">Reservar con nuestro socio ↗</a><span class="partner-tag">Enlace de socio</span></div>
-        </div>
-      </div>
-</div>
   </div>
 </section>
 </main>
@@ -707,6 +664,7 @@
 <a href="/es/itinerary/">Itinerario</a>
       <a href="/es/activities/">Actividades</a>
       <a href="/es/events/">Eventos y festivales</a>
+      <a href="/es/city-pass/">City Pass</a>
 <a href="/es/savings/">Ahorro</a>
 <a href="/es/disclosure/">Transparencia</a>
 <a href="/es/feedback/">Sugerencias</a>

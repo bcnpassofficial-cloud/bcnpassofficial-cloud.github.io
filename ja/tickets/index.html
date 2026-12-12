@@ -55,6 +55,7 @@
 <a class="nav-btn" href="/ja/itinerary/">旅程プラン</a>
       <a class="nav-btn" href="/ja/activities/">アクティビティ</a>
       <a class="nav-btn" href="/ja/events/">イベント＆フェスティバル</a>
+      <a class="nav-btn" href="/ja/city-pass/">シティパス</a>
 <a class="nav-btn" href="/ja/feedback/">ご意見・ご感想</a>
 <div class="lang-switch">
 <button type="button" class="lang-switch__toggle" id="langToggle" aria-haspopup="true" aria-expanded="false" title="このページを別の言語で見る"><svg class="lang-switch__globe" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 4 6 4 9s-1.5 6.3-4 9c-2.5-2.7-4-6-4-9s1.5-6.3 4-9z"/></svg><span class="lang-switch__current">日本語</span><svg class="lang-switch__chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -89,7 +90,6 @@
       <button class="cat-btn" data-cat="shows">ショー＆ナイトライフ</button>
 <button class="cat-btn" data-cat="sports">スポーツ</button>
 <button class="cat-btn" data-cat="transport">交通</button>
-<button class="cat-btn" data-cat="combined">コンビネーションパス</button>
 </div>
 
     <div class="ticket-search">
@@ -327,7 +327,7 @@
 <div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Poble+Espanyol&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_poble_espanyol" target="_blank" rel="sponsored noopener">提携先で予約する ↗</a><span class="partner-tag">パートナーリンク</span></div>
 </div>
       </div>
-<p class="pass-pointer">美術館を3つ以上訪れる予定ですか? <a href="#" onclick="goToCombinedPass(); return false;">複数の美術館をまとめたパスは、コンビネーションパスのページをご覧ください →</a></p>
+<p class="pass-pointer">美術館を3つ以上訪れる予定ですか? <a href="/ja/city-pass/">複数の美術館をまとめたパスは、コンビネーションパスのページをご覧ください →</a></p>
 </div>
 
     <!-- Views & Sightseeing -->
@@ -406,7 +406,7 @@
 </div>
       </div>
       <p class="pass-pointer">港をめぐるボートツアーをお探しですか？<a href="/ja/activities/#water">アクティビティ</a>をご覧ください。</p>
-    <p class="pass-pointer">ファミリー向けスポットを3つ以上訪れる予定ですか? <a href="#" onclick="goToCombinedPass(); return false;">ファミリー向け複数施設カードは、コンビネーションパスのページをご覧ください →</a></p>
+    <p class="pass-pointer">ファミリー向けスポットを3つ以上訪れる予定ですか? <a href="/ja/city-pass/">ファミリー向け複数施設カードは、コンビネーションパスのページをご覧ください →</a></p>
       <p class="pass-pointer">小さなお子さま連れですか？ご予約の前に、各施設の公式ページでベビーカーの利用可否、おむつ替えスペース、年齢別のチケット規定をご確認ください。</p>
     </div>
 
@@ -531,7 +531,7 @@
 <a class="btn btn-primary" href="https://www.tmb.cat/en/barcelona-fares-metro-bus" rel="noopener" target="_blank">公式チケットを予約する →</a>
 </div>
 </div>
-<p class="pass-pointer">地下鉄、バス、トラム、近郊列車、モンジュイックのケーブルカーを数日間利用する予定ですか? <a href="#" onclick="goToCombinedPass(); return false;">乗り放題のシティ・トラベルカードは、コンビネーションパスのページをご覧ください →</a></p>
+<p class="pass-pointer">地下鉄、バス、トラム、近郊列車、モンジュイックのケーブルカーを数日間利用する予定ですか? <a href="/ja/city-pass/">乗り放題のシティ・トラベルカードは、コンビネーションパスのページをご覧ください →</a></p>
 <h4 class="subcat-heading">タクシー</h4>
 <div class="ticket-grid">
 <div class="ticket-card">
@@ -643,49 +643,6 @@
       </div>
 </div>
 <!-- Combined Pass -->
-<div class="cat-panel" id="cat-combined">
-<div class="cat-banner">
-<img alt="Combined multi-attraction passes for Barcelona" src="/images/illustration-combined-pass.svg"/>
-<div>
-<h3>コンビネーションパス</h3>
-<p>本物の公式マルチアトラクション・複数日パス――私的な転売業者のセット販売とは異なります。1回の旅で複数のスポットを回るならお得です。</p>
-</div>
-</div>
-<div class="ticket-grid">
-<div class="ticket-card pass-teal">
-<div class="dot">1</div>
-<h4>6館共通ミュージアムパス</h4>
-<p>バルセロナを代表する6つの美術館(すでに当サイトに掲載しているピカソ美術館やMNACを含む)を1枚の公式チケットで巡れます。3館訪れれば元が取れます。</p>
-<a class="btn btn-primary" href="https://articketbcn.org" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-<div class="ticket-card pass-coral">
-<div class="dot">2</div>
-<h4>ファミリー・アトラクションカード</h4>
-<p>バルセロナ公式観光局が直接発行するカード。動物園、ティビダボ、コスモカイシャ、水族館への無料入場に加え、72〜120時間の公共交通機関乗り放題が含まれます。</p>
-<a class="btn btn-primary" href="https://bcnshop.barcelonaturisme.com/shopv3/en/product/27675/barcelona-card-family.html" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-<div class="ticket-card pass-amber">
-<div class="dot">3</div>
-<h4>シティ・トラベルカード</h4>
-<p>市の交通機関自身が発行する公式交通パス――空港線を含む地下鉄、バス、トラム、近郊列車が24〜120時間乗り放題になります。</p>
-<a class="btn btn-primary" href="https://www.tmb.cat/en/barcelona-fares-metro-bus/tickets-visit-barcelona/barcelona-travel-card-hola-bcn" rel="noopener" target="_blank">公式チケットを予約する →</a>
-<div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Hola+Barcelona+travel+card&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_hola_barcelona_travel_card" target="_blank" rel="sponsored noopener">提携先で予約する ↗</a><span class="partner-tag">パートナーリンク</span></div>
-</div>
-<div class="ticket-card pass-teal">
-<div class="dot">4</div>
-<h4>バルシーノ・サクラカード</h4>
-<p>バルセロナ大聖堂が直接発行するパスで、大聖堂やサンタ・マリア・デル・マル教会など、市内の歴史的な宗教施設を1回の有効期間内で巡れます。</p>
-<a class="btn btn-primary" href="https://tickets.catedralbcn.org/en" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-        <div class="ticket-card pass-coral">
-          <div class="dot">5</div>
-          <h4>Barcelona Card</h4>
-          <p>バルセロナ公式観光局が発行。公共交通機関が乗り放題で、多くの美術館や観光施設に無料または割引で入場できます（72〜120時間）。</p>
-          <a class="btn btn-primary" href="https://bcnshop.barcelonaturisme.com/shopv3/en/" target="_blank" rel="noopener">公式チケットを予約する →</a>
-<div class="partner-row"><a class="btn btn-outline btn-partner" href="https://www.getyourguide.com/s/?q=Barcelona+Card&amp;partner_id=8GRBBEO&amp;utm_medium=online_publisher&amp;cmp=bcnpass_barcelona_card" target="_blank" rel="sponsored noopener">提携先で予約する ↗</a><span class="partner-tag">パートナーリンク</span></div>
-        </div>
-      </div>
-</div>
   </div>
 </section>
 </main>
@@ -707,6 +664,7 @@
 <a href="/ja/itinerary/">旅程プラン</a>
       <a href="/ja/activities/">アクティビティ</a>
       <a href="/ja/events/">イベント＆フェスティバル</a>
+      <a href="/ja/city-pass/">シティパス</a>
 <a href="/ja/savings/">節約ガイド</a>
 <a href="/ja/disclosure/">運営情報</a>
 <a href="/ja/feedback/">ご意見・ご感想</a>

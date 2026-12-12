@@ -1046,3 +1046,14 @@ button{font-family:var(--font-body);cursor:pointer;}
 .ticket-search-row .btn{white-space:nowrap;}
 .act-search{margin-bottom:14px;}
 .cat-nav + .ticket-search{margin-top:-16px;}
+
+.pass-price{font-size:14.5px;}
+.pass-price strong{color:var(--teal);font-size:17px;}
+
+/* Eight menu items: let the desktop menu wrap onto a second row instead of overflowing */
+@media (min-width:861px){
+  .header-inner{flex-wrap:wrap;row-gap:8px;}
+  .main-nav{flex-wrap:wrap;justify-content:center;margin-left:auto;margin-right:auto;}
+}
+/* City Pass cards: long partner button labels may wrap on narrow phones */
+#city-pass .btn{white-space:normal;max-width:100%;}
