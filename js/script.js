@@ -18,6 +18,8 @@ if (langToggle && langMenu) {
     e.stopPropagation();
     const isOpen = langMenu.classList.toggle('open');
     langToggle.setAttribute('aria-expanded', isOpen);
+    // On phones, bring the opened list into view inside the menu
+    if (isOpen && window.innerWidth <= 860) langMenu.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   });
   document.addEventListener('click', (e) => {
     if (langMenu.classList.contains('open') && !langMenu.contains(e.target) && e.target !== langToggle) {

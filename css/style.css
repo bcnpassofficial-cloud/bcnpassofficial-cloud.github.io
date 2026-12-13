@@ -1057,3 +1057,9 @@ button{font-family:var(--font-body);cursor:pointer;}
 }
 /* City Pass cards: long partner button labels may wrap on narrow phones */
 #city-pass .btn{white-space:normal;max-width:100%;}
+
+/* Mobile menu: scroll inside the menu when it is taller than the screen (header is sticky) */
+@media (max-width:860px){
+  .main-nav{max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;}
+  .main-nav > *{flex-shrink:0;}
+}
