@@ -119,15 +119,16 @@ stars.forEach(star => {
   });
 });
 
-// ===== Feedback form (front-end only demo) =====
+// ===== Feedback form (opens the visitor's email app) =====
 const feedbackForm = document.getElementById('feedbackForm');
 if (feedbackForm) {
   feedbackForm.addEventListener('submit', (e) => {
     e.preventDefault();
-    alert('Thanks for your feedback! (Connect this form to an email service or backend to start receiving real messages.)');
-    feedbackForm.reset();
-    stars.forEach(s => s.classList.remove('filled'));
-    selectedRating = 0;
+    const val = (id) => document.getElementById(id).value;
+    const body = val('fbMessage') + '\n\n' + val('fbName') + ' <' + val('fbEmail') + '>' +
+      (selectedRating ? '\n' + '★'.repeat(selectedRating) : '');
+    window.location.href = 'mailto:BCNPassOfficial@gmail.com?subject=' +
+      encodeURIComponent(val('fbTopic')) + '&body=' + encodeURIComponent(body);
   });
 }
 
