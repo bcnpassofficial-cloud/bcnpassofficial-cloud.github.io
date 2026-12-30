@@ -1066,3 +1066,8 @@ button{font-family:var(--font-body);cursor:pointer;}
 
 /* Korean: break lines between words, not inside them */
 :lang(ko) body, html:lang(ko){word-break:keep-all;overflow-wrap:break-word;}
+
+/* Coffee note after official link / PDF clicks */
+.coffee-note{position:fixed;right:16px;bottom:16px;z-index:1000;width:300px;max-width:calc(100vw - 32px);box-sizing:border-box;padding:16px;background:#fff;border:2px solid var(--amber);border-radius:14px;box-shadow:0 8px 24px rgba(31,42,42,.18);}
+.coffee-note p{margin:0 24px 12px 0;font-size:14px;color:var(--text);}
+.coffee-close{position:absolute;top:6px;right:8px;border:0;background:none;font-size:22px;line-height:1;color:var(--text-secondary);}
