@@ -104,6 +104,7 @@
       <button class="itin-tab active" id="tabBtn-barcelona" data-tab="barcelona" role="tab" aria-selected="true">추천 일정 (1~5일)</button>
       <button class="itin-tab" id="tabBtn-build" data-tab="build" role="tab" aria-selected="false">나만의 일정 만들기</button>
       <button class="itin-tab" id="tabBtn-daytrips" data-tab="daytrips" role="tab" aria-selected="false">바르셀로나 근교 당일치기</button>
+      <button class="itin-tab" id="tabBtn-layover" data-tab="layover" role="tab" aria-selected="false">공항 환승 일정(6–7시간)</button>
     </div>
 
     <div class="itin-pane active" id="tab-barcelona" role="tabpanel">
@@ -1401,6 +1402,66 @@
     </div>
 
 <!--GEN-START-->
+    <div class="itin-pane" id="tab-layover" role="tabpanel" hidden>
+      <div class="day-block">
+        <div class="day-block-head">
+          <span class="day-number">6–7 h</span>
+          <div>
+            <h3>환승 중 바르셀로나: 공항에서 공항까지</h3>
+            <p class="day-area">공항 → 그라시아 거리 → 고딕 지구 → 공항</p>
+          </div>
+        </div>
+        <p class="day-intro"><strong>6~7시간 환승용.</strong> 공항 밖에서 약 4시간, 출입국·보안 검색 시간을 남겨 둡니다. 시간은 도착장을 나선 때부터입니다.</p>
+        <div class="itin-callout"><strong>공항을 나서기 전:</strong> 여권이나 비자로 스페인 입국이 가능한지, 수하물이 다음 항공편까지 연결되는지, 출발 터미널(T1 또는 T2)을 확인하세요. 출발 2시간 전까지 돌아오세요.</div>
+        <div class="itin-timeline">
+            <div class="itin-stop">
+              <div class="itin-time">0:00</div>
+              <div class="itin-content">
+                <h5>공항에서 카탈루냐 광장으로</h5>
+                <p>아에로부스(T1은 A1, T2는 A2)로 약 35분. 편도 7.75€, 왕복 13.30€(2026년 요금, 2027년 요금은 확인).</p>
+                <a class="itin-link" href="https://aerobusbarcelona.es/en/" target="_blank" rel="noopener">아에로부스 공식 사이트 →</a>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">0:45</div>
+              <div class="itin-content">
+                <h5>그라시아 거리</h5>
+                <p>카사 바트요와 라 페드레라를 밖에서 감상합니다. 6시간뿐이라면 건너뛰세요.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">1:25</div>
+              <div class="itin-content">
+                <h5>고딕 지구</h5>
+                <p>포르탈 데 란젤 거리를 따라 대성당과 산 자우메 광장까지 걷습니다.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">2:25</div>
+              <div class="itin-content">
+                <h5>람블라스 거리와 보케리아 시장</h5>
+                <p>간단히 간식을 즐기세요. 일요일과 공휴일은 휴장입니다.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">2:45</div>
+              <div class="itin-content">
+                <h5>공항으로 복귀</h5>
+                <p>카탈루냐 광장까지 걸어가 아에로부스로 터미널에 갑니다.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">3:45</div>
+              <div class="itin-content">
+                <h5>출발장 도착</h5>
+                <p>바로 보안 검색대로 가세요. 여유 시간은 교통과 대기에 대비합니다.</p>
+              </div>
+            </div>
+        </div>
+        <a class="btn btn-outline" style="margin-top:16px" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pla%C3%A7a+de+Catalunya%2C+Barcelona&amp;destination=Pla%C3%A7a+de+Catalunya%2C+Barcelona&amp;waypoints=Casa+Batll%C3%B3%7CBarcelona+Cathedral%7CPla%C3%A7a+de+Sant+Jaume%7CMercat+de+la+Boqueria&amp;travelmode=walking" target="_blank" rel="noopener">Google 지도에서 도보 경로 열기 →</a>
+      </div>
+    </div>
+
     <div class="itin-pane" id="tab-build" role="tabpanel" hidden>
       <div class="itin-warning">
         <strong>관심사와 일수를 고르면 일정이 바로 나타납니다.</strong> 먼저 티켓을 확인하세요: 시간 지정 입장권(사그라다 파밀리아, 구엘 공원, 캄프 누 등)은 매진될 수 있습니다. 표시된 시간은 일반적인 기준입니다.
@@ -3011,7 +3072,7 @@
   </div>
 </footer>
 
-<script src="/js/script.js?v=18"></script>
+<script src="/js/script.js?v=19"></script>
 <!--INL-START-->
 <script>
 (function(){

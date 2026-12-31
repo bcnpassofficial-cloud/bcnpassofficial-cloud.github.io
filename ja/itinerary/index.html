@@ -96,6 +96,7 @@
       <button class="itin-tab active" id="tabBtn-barcelona" data-tab="barcelona" role="tab" aria-selected="true">おすすめプラン(1〜5日)</button>
       <button class="itin-tab" id="tabBtn-build" data-tab="build" role="tab" aria-selected="false">旅程を作成する</button>
       <button class="itin-tab" id="tabBtn-daytrips" data-tab="daytrips" role="tab" aria-selected="false">バルセロナからの日帰り旅行</button>
+      <button class="itin-tab" id="tabBtn-layover" data-tab="layover" role="tab" aria-selected="false">乗り継ぎプラン（6〜7時間）</button>
     </div>
 
     <div class="itin-pane active" id="tab-barcelona" role="tabpanel">
@@ -1386,6 +1387,66 @@
     </div>
 
 <!--GEN-START-->
+    <div class="itin-pane" id="tab-layover" role="tabpanel" hidden>
+      <div class="day-block">
+        <div class="day-block-head">
+          <span class="day-number">6–7 h</span>
+          <div>
+            <h3>乗り継ぎで楽しむバルセロナ：空港発・空港着</h3>
+            <p class="day-area">空港 → グラシア通り → ゴシック地区 → 空港</p>
+          </div>
+        </div>
+        <p class="day-intro"><strong>6〜7時間の乗り継ぎ向け.</strong> 空港外で約4時間。入国審査と保安検査の時間も見込んでいます。時刻は到着ロビーを出てからの経過時間です。</p>
+        <div class="itin-callout"><strong>空港を出る前に：</strong>スペインに入国できるパスポート・ビザか、荷物が次の便まで直送されるか、出発ターミナル（T1またはT2）を確認してください。出発の2時間以上前に戻りましょう。</div>
+        <div class="itin-timeline">
+            <div class="itin-stop">
+              <div class="itin-time">0:00</div>
+              <div class="itin-content">
+                <h5>空港からカタルーニャ広場へ</h5>
+                <p>アエロバス（T1はA1、T2はA2）で約35分。片道7.75€、往復13.30€（2026年の料金。2027年分は要確認）。</p>
+                <a class="itin-link" href="https://aerobusbarcelona.es/en/" target="_blank" rel="noopener">アエロバス公式サイト →</a>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">0:45</div>
+              <div class="itin-content">
+                <h5>グラシア通り</h5>
+                <p>カサ・バトリョとラ・ペドレラを外から見学。6時間の場合はここを省略してください。</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">1:25</div>
+              <div class="itin-content">
+                <h5>ゴシック地区</h5>
+                <p>ポルタル・デ・ランジェル通りを下り、大聖堂とサン・ジャウマ広場へ。</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">2:25</div>
+              <div class="itin-content">
+                <h5>ランブラス通りとボケリア市場</h5>
+                <p>軽く一口。市場は日曜・祝日が休みです。</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">2:45</div>
+              <div class="itin-content">
+                <h5>空港へ戻る</h5>
+                <p>カタルーニャ広場まで歩き、アエロバスで出発ターミナルへ。</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">3:45</div>
+              <div class="itin-content">
+                <h5>出発ロビー到着</h5>
+                <p>すぐに保安検査へ。余裕時間は渋滞や行列に備えたものです。</p>
+              </div>
+            </div>
+        </div>
+        <a class="btn btn-outline" style="margin-top:16px" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pla%C3%A7a+de+Catalunya%2C+Barcelona&amp;destination=Pla%C3%A7a+de+Catalunya%2C+Barcelona&amp;waypoints=Casa+Batll%C3%B3%7CBarcelona+Cathedral%7CPla%C3%A7a+de+Sant+Jaume%7CMercat+de+la+Boqueria&amp;travelmode=walking" target="_blank" rel="noopener">Googleマップで徒歩ルートを開く →</a>
+      </div>
+    </div>
+
     <div class="itin-pane" id="tab-build" role="tabpanel" hidden>
       <div class="itin-warning">
         <strong>ご興味と日数を選ぶと、すぐにプランが表示されます。</strong>先にチケットの空き状況をご確認ください:時間指定チケット(サグラダ・ファミリア、グエル公園、カンプ・ノウなど)は売り切れることがあります。表示の営業時間は通常のものです。
@@ -2959,7 +3020,7 @@
 </div>
 </footer>
 
-<script src="/js/script.js?v=18"></script>
+<script src="/js/script.js?v=19"></script>
 <!--INL-START-->
 <script>
 (function(){

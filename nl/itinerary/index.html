@@ -104,6 +104,7 @@
       <button class="itin-tab active" id="tabBtn-barcelona" data-tab="barcelona" role="tab" aria-selected="true">Onze kant-en-klare plannen (1–5 dagen)</button>
       <button class="itin-tab" id="tabBtn-build" data-tab="build" role="tab" aria-selected="false">Stel je reisplan samen</button>
       <button class="itin-tab" id="tabBtn-daytrips" data-tab="daytrips" role="tab" aria-selected="false">Dagtrips vanuit Barcelona</button>
+      <button class="itin-tab" id="tabBtn-layover" data-tab="layover" role="tab" aria-selected="false">Overstap op de luchthaven (6–7 u)</button>
     </div>
 
     <div class="itin-pane active" id="tab-barcelona" role="tabpanel">
@@ -1394,6 +1395,66 @@
     </div>
 
 <!--GEN-START-->
+    <div class="itin-pane" id="tab-layover" role="tabpanel" hidden>
+      <div class="day-block">
+        <div class="day-block-head">
+          <span class="day-number">6–7 h</span>
+          <div>
+            <h3>Barcelona tijdens je overstap: van luchthaven tot luchthaven</h3>
+            <p class="day-area">Luchthaven → Passeig de Gràcia → Gotische wijk → Luchthaven</p>
+          </div>
+        </div>
+        <p class="day-intro"><strong>Voor overstappen van 6–7 uur.</strong> Ongeveer 4 uur buiten de luchthaven, met marge voor grens- en veiligheidscontrole. De tijden tellen vanaf het verlaten van de aankomsthal.</p>
+        <div class="itin-callout"><strong>Voor je de luchthaven verlaat:</strong> check of je met je paspoort of visum Spanje in mag, of je bagage doorgaat naar je volgende vlucht en van welke terminal je vertrekt (T1 of T2). Wees minstens 2 uur voor vertrek terug.</div>
+        <div class="itin-timeline">
+            <div class="itin-stop">
+              <div class="itin-time">0:00</div>
+              <div class="itin-content">
+                <h5>Van luchthaven naar Plaça de Catalunya</h5>
+                <p>Neem de Aerobús (A1 vanaf T1, A2 vanaf T2), ongeveer 35 minuten. € 7,75 enkel of € 13,30 retour (tarieven 2026; check 2027).</p>
+                <a class="itin-link" href="https://aerobusbarcelona.es/en/" target="_blank" rel="noopener">Officiële Aerobús-website →</a>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">0:45</div>
+              <div class="itin-content">
+                <h5>Passeig de Gràcia</h5>
+                <p>Bekijk Casa Batlló en La Pedrera van buiten. Heb je maar 6 uur, sla deze stop over.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">1:25</div>
+              <div class="itin-content">
+                <h5>Gotische wijk</h5>
+                <p>Loop via Portal de l’Àngel naar de kathedraal en Plaça Sant Jaume.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">2:25</div>
+              <div class="itin-content">
+                <h5>La Rambla en de Boqueria-markt</h5>
+                <p>Tijd voor een snelle hap. De markt is dicht op zon- en feestdagen.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">2:45</div>
+              <div class="itin-content">
+                <h5>Terug naar de luchthaven</h5>
+                <p>Loop naar Plaça de Catalunya en neem de Aerobús naar je terminal.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">3:45</div>
+              <div class="itin-content">
+                <h5>Aankomst bij vertrek</h5>
+                <p>Ga direct door de veiligheidscontrole. De marge vangt verkeer en rijen op.</p>
+              </div>
+            </div>
+        </div>
+        <a class="btn btn-outline" style="margin-top:16px" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pla%C3%A7a+de+Catalunya%2C+Barcelona&amp;destination=Pla%C3%A7a+de+Catalunya%2C+Barcelona&amp;waypoints=Casa+Batll%C3%B3%7CBarcelona+Cathedral%7CPla%C3%A7a+de+Sant+Jaume%7CMercat+de+la+Boqueria&amp;travelmode=walking" target="_blank" rel="noopener">Wandelroute openen in Google Maps →</a>
+      </div>
+    </div>
+
     <div class="itin-pane" id="tab-build" role="tabpanel" hidden>
       <div class="itin-warning">
         <strong>Kies je interesses en dagen — je plan verschijnt direct.</strong> Check eerst de beschikbaarheid van tickets: tickets met tijdslot (Sagrada Família, Park Güell, Camp Nou en andere) kunnen uitverkopen. De getoonde tijden zijn gebruikelijk.
@@ -2969,7 +3030,7 @@
   </div>
 </footer>
 
-<script src="/js/script.js?v=18"></script>
+<script src="/js/script.js?v=19"></script>
 <!--INL-START-->
 <script>
 (function(){

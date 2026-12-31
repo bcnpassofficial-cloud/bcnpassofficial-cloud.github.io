@@ -104,6 +104,7 @@
       <button class="itin-tab active" id="tabBtn-barcelona" data-tab="barcelona" role="tab" aria-selected="true">Unsere fertigen Pläne (1–5 Tage)</button>
       <button class="itin-tab" id="tabBtn-build" data-tab="build" role="tab" aria-selected="false">Eigenen Plan erstellen</button>
       <button class="itin-tab" id="tabBtn-daytrips" data-tab="daytrips" role="tab" aria-selected="false">Tagesausflüge ab Barcelona</button>
+      <button class="itin-tab" id="tabBtn-layover" data-tab="layover" role="tab" aria-selected="false">Zwischenstopp am Flughafen (6–7 Std.)</button>
     </div>
 
     <div class="itin-pane active" id="tab-barcelona" role="tabpanel">
@@ -1394,6 +1395,66 @@
     </div>
 
 <!--GEN-START-->
+    <div class="itin-pane" id="tab-layover" role="tabpanel" hidden>
+      <div class="day-block">
+        <div class="day-block-head">
+          <span class="day-number">6–7 h</span>
+          <div>
+            <h3>Barcelona im Transit: vom Flughafen zum Flughafen</h3>
+            <p class="day-area">Flughafen → Passeig de Gràcia → Gotisches Viertel → Flughafen</p>
+          </div>
+        </div>
+        <p class="day-intro"><strong>Für Umstiege von 6–7 Stunden.</strong> Rund 4 Stunden außerhalb des Flughafens, mit Puffer für Pass- und Sicherheitskontrollen. Die Zeiten zählen ab Verlassen der Ankunftshalle.</p>
+        <div class="itin-callout"><strong>Vor dem Verlassen des Flughafens:</strong> Prüfen Sie, ob Pass oder Visum die Einreise nach Spanien erlauben, ob das Gepäck durchgecheckt ist und von welchem Terminal Sie abfliegen (T1 oder T2). Seien Sie mindestens 2 Stunden vor Abflug zurück.</div>
+        <div class="itin-timeline">
+            <div class="itin-stop">
+              <div class="itin-time">0:00</div>
+              <div class="itin-content">
+                <h5>Vom Flughafen zur Plaça de Catalunya</h5>
+                <p>Mit dem Aerobús (A1 ab T1, A2 ab T2), rund 35 Minuten. 7,75 € einfach oder 13,30 € hin und zurück (Preise 2026; für 2027 prüfen).</p>
+                <a class="itin-link" href="https://aerobusbarcelona.es/en/" target="_blank" rel="noopener">Offizielle Aerobús-Website →</a>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">0:45</div>
+              <div class="itin-content">
+                <h5>Passeig de Gràcia</h5>
+                <p>Casa Batlló und La Pedrera von außen ansehen. Bei nur 6 Stunden diesen Stopp auslassen.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">1:25</div>
+              <div class="itin-content">
+                <h5>Gotisches Viertel</h5>
+                <p>Über Portal de l’Àngel zur Kathedrale und zur Plaça Sant Jaume.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">2:25</div>
+              <div class="itin-content">
+                <h5>La Rambla und Boqueria-Markt</h5>
+                <p>Zeit für einen Snack. Der Markt ist sonntags und feiertags geschlossen.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">2:45</div>
+              <div class="itin-content">
+                <h5>Zurück zum Flughafen</h5>
+                <p>Zur Plaça de Catalunya gehen und mit dem Aerobús zum Terminal fahren.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">3:45</div>
+              <div class="itin-content">
+                <h5>Ankunft am Abflug</h5>
+                <p>Direkt zur Sicherheitskontrolle. Der Puffer deckt Verkehr und Schlangen ab.</p>
+              </div>
+            </div>
+        </div>
+        <a class="btn btn-outline" style="margin-top:16px" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pla%C3%A7a+de+Catalunya%2C+Barcelona&amp;destination=Pla%C3%A7a+de+Catalunya%2C+Barcelona&amp;waypoints=Casa+Batll%C3%B3%7CBarcelona+Cathedral%7CPla%C3%A7a+de+Sant+Jaume%7CMercat+de+la+Boqueria&amp;travelmode=walking" target="_blank" rel="noopener">Fußroute in Google Maps öffnen →</a>
+      </div>
+    </div>
+
     <div class="itin-pane" id="tab-build" role="tabpanel" hidden>
       <div class="itin-warning">
         <strong>Wählen Sie Ihre Interessen und Tage – Ihr Plan erscheint sofort.</strong> Prüfen Sie zuerst die Ticketverfügbarkeit: Tickets mit Zeitfenster (Sagrada Família, Park Güell, Camp Nou und andere) können ausverkauft sein. Die angezeigten Öffnungszeiten sind typisch.
@@ -2969,7 +3030,7 @@
   </div>
 </footer>
 
-<script src="/js/script.js?v=18"></script>
+<script src="/js/script.js?v=19"></script>
 <!--INL-START-->
 <script>
 (function(){

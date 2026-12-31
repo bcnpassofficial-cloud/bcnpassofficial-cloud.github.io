@@ -104,6 +104,7 @@
       <button class="itin-tab active" id="tabBtn-barcelona" data-tab="barcelona" role="tab" aria-selected="true">Our ready-made plans (1–5 days)</button>
       <button class="itin-tab" id="tabBtn-build" data-tab="build" role="tab" aria-selected="false">Build your itinerary</button>
       <button class="itin-tab" id="tabBtn-daytrips" data-tab="daytrips" role="tab" aria-selected="false">Day trips from Barcelona</button>
+      <button class="itin-tab" id="tabBtn-layover" data-tab="layover" role="tab" aria-selected="false">Airport layover (6–7 h)</button>
     </div>
 
     <div class="itin-pane active" id="tab-barcelona" role="tabpanel">
@@ -1401,6 +1402,66 @@
     </div>
 
 <!--GEN-START-->
+    <div class="itin-pane" id="tab-layover" role="tabpanel" hidden>
+      <div class="day-block">
+        <div class="day-block-head">
+          <span class="day-number">6–7 h</span>
+          <div>
+            <h3>Barcelona in transit: airport to airport</h3>
+            <p class="day-area">Airport → Passeig de Gràcia → Gothic Quarter → Airport</p>
+          </div>
+        </div>
+        <p class="day-intro"><strong>For 6–7 hour layovers.</strong> About 4 hours outside the airport, with time left for border checks and security. Times count from when you leave arrivals.</p>
+        <div class="itin-callout"><strong>Before you leave the airport:</strong> check that your passport or visa lets you enter Spain, whether your bags go through to your next flight, and which terminal you leave from (T1 or T2). Be back at least 2 hours before departure.</div>
+        <div class="itin-timeline">
+            <div class="itin-stop">
+              <div class="itin-time">0:00</div>
+              <div class="itin-content">
+                <h5>Airport to Plaça de Catalunya</h5>
+                <p>Take the Aerobús (A1 from T1, A2 from T2), about 35 minutes. €7.75 one way or €13.30 return (2026 fares; check for 2027).</p>
+                <a class="itin-link" href="https://aerobusbarcelona.es/en/" target="_blank" rel="noopener">Official Aerobús website →</a>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">0:45</div>
+              <div class="itin-content">
+                <h5>Passeig de Gràcia</h5>
+                <p>See Casa Batlló and La Pedrera from outside. With only 6 hours, skip this stop.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">1:25</div>
+              <div class="itin-content">
+                <h5>Gothic Quarter</h5>
+                <p>Walk down Portal de l’Àngel to Barcelona Cathedral and Plaça Sant Jaume.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">2:25</div>
+              <div class="itin-content">
+                <h5>La Rambla and Boqueria market</h5>
+                <p>Stop for a quick snack. The market is closed on Sundays and holidays.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">2:45</div>
+              <div class="itin-content">
+                <h5>Back to the airport</h5>
+                <p>Walk to Plaça de Catalunya and take the Aerobús back to your terminal.</p>
+              </div>
+            </div>
+            <div class="itin-stop">
+              <div class="itin-time">3:45</div>
+              <div class="itin-content">
+                <h5>Arrive at departures</h5>
+                <p>Go straight to security. Spare time covers traffic and queues.</p>
+              </div>
+            </div>
+        </div>
+        <a class="btn btn-outline" style="margin-top:16px" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pla%C3%A7a+de+Catalunya%2C+Barcelona&amp;destination=Pla%C3%A7a+de+Catalunya%2C+Barcelona&amp;waypoints=Casa+Batll%C3%B3%7CBarcelona+Cathedral%7CPla%C3%A7a+de+Sant+Jaume%7CMercat+de+la+Boqueria&amp;travelmode=walking" target="_blank" rel="noopener">Open walking route in Google Maps →</a>
+      </div>
+    </div>
+
     <div class="itin-pane" id="tab-build" role="tabpanel" hidden>
       <div class="itin-warning">
         <strong>Pick your interests and days — your plan appears instantly.</strong> Check ticket availability first: timed tickets (Sagrada Família, Park Güell, Camp Nou and others) can sell out. Hours shown are typical.
@@ -3011,7 +3072,7 @@
   </div>
 </footer>
 
-<script src="/js/script.js?v=18"></script>
+<script src="/js/script.js?v=19"></script>
 <!--INL-START-->
 <script>
 (function(){
