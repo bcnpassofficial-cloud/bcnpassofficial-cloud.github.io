@@ -1071,3 +1071,7 @@ button{font-family:var(--font-body);cursor:pointer;}
 .coffee-note{position:fixed;right:16px;bottom:16px;z-index:1000;width:300px;max-width:calc(100vw - 32px);box-sizing:border-box;padding:16px;background:#fff;border:2px solid var(--amber);border-radius:14px;box-shadow:0 8px 24px rgba(31,42,42,.18);}
 .coffee-note p{margin:0 24px 12px 0;font-size:14px;color:var(--text);}
 .coffee-close{position:absolute;top:6px;right:8px;border:0;background:none;font-size:22px;line-height:1;color:var(--text-secondary);}
+
+.act-meta li.act-price{background:#FBF1D6;}
+.act-tags{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px;}
+.act-tags li{font-size:11.5px;color:var(--teal-dark);border:1px solid var(--sand);border-radius:999px;padding:2px 9px;}
