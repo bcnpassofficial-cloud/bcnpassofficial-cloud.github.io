@@ -66,6 +66,7 @@
       <a class="nav-btn" href="/fr/activities/">Activités</a>
       <a class="nav-btn" href="/fr/events/">Événements &amp; festivals</a>
       <a class="nav-btn" href="/fr/city-pass/">City Pass</a>
+      <a class="nav-btn" href="/fr/plan-your-stay/">Préparer son séjour</a>
       <a class="nav-btn" href="/fr/feedback/">Avis</a>
           <div class="lang-switch">
         <button type="button" class="lang-switch__toggle" id="langToggle" aria-haspopup="true" aria-expanded="false" title="Voir cette page dans une autre langue">
@@ -109,11 +110,10 @@
       <button class="cat-btn" data-cat="views">Panoramas &amp; visites</button>
       <button class="cat-btn" data-cat="shows">Spectacles &amp; sorties</button>
       <button class="cat-btn" data-cat="sports">Sport</button>
-      <button class="cat-btn" data-cat="transport">Transports</button>
     </div>
 
     <div class="ticket-search">
-      <input type="search" id="ticketSearch" placeholder="Rechercher un lieu, p. ex. Sagrada Família, zoo, métro…" aria-label="Rechercher un lieu" autocomplete="off">
+      <input type="search" id="ticketSearch" placeholder="Rechercher un lieu, p. ex. Sagrada Família, zoo, musée…" aria-label="Rechercher un lieu" autocomplete="off">
       <p class="ticket-noresults" id="ticketNoResults" hidden>Aucun lieu trouvé — essayez un autre mot.</p>
     </div>
 
@@ -532,160 +532,6 @@
       </div>
     </div>
 
-    <!-- Transport -->
-    <div class="cat-panel" id="cat-transport">
-      <div class="cat-banner">
-        <img src="/images/illustration-transport.svg" alt="Transports à Barcelone">
-        <div>
-          <h3>Transports</h3>
-          <p>Pour aller à Barcelone, en repartir et s’y déplacer — vélos, métro, taxis, bus, trains et ports de croisière.</p>
-        </div>
-      </div>
-
-      <h4 class="subcat-heading">Vélo</h4>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>Bicing</h4>
-          <p>Le service officiel de vélos en libre-service de Barcelone — abonnez-vous pour prendre et déposer des vélos dans les stations de la ville.</p>
-          <a class="btn btn-primary" href="https://www.barcelona.cat/internationalwelcome/en/procedure/bicing-subscription" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">2</div>
-          <h4>AMBici</h4>
-          <p>Le service régional de vélos en libre-service de TMB, qui couvre Barcelone et les communes environnantes.</p>
-          <a class="btn btn-primary" href="https://www.tmb.cat/en/barcelona/ambici" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-        </div>
-      </div>
-
-      <h4 class="subcat-heading">Transports urbains</h4>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>TMB — Tarifs métro &amp; bus</h4>
-          <p>Les tarifs officiels des trajets simples et multiples du réseau de métro, tramway et bus de Barcelone, géré par TMB.</p>
-          <a class="btn btn-primary" href="https://www.tmb.cat/en/barcelona-fares-metro-bus" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-        </div>
-      </div>
-      <p class="pass-pointer fare-note">ℹ️ <strong>Tarifs des transports en commun au 1er janvier 2027 :</strong> ticket à l'unité métro/bus 3 € ; T-casual (10 trajets, 1 zone) 13,60 €.</p>
-      <p class="pass-pointer">Vous utilisez le métro, le bus, le tramway, les trains locaux et le funiculaire de Montjuïc pendant plusieurs jours ? <a href="/fr/city-pass/">Consultez notre section Pass combiné pour la City Travel Card illimitée →</a></p>
-
-      <h4 class="subcat-heading">Taxi</h4>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>Cabify</h4>
-          <p>Réservez une course privée dans Barcelone via l’application Cabify.</p>
-          <a class="btn btn-primary" href="https://cabify.com/en" target="_blank" rel="noopener">Télécharger l’application →</a>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">2</div>
-          <h4>Bolt</h4>
-          <p>Application de VTC disponible à Barcelone pour des trajets rapides de point à point.</p>
-          <a class="btn btn-primary" href="https://bolt.eu/en/cities/barcelona/" target="_blank" rel="noopener">Télécharger l’application →</a>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">3</div>
-          <h4>FreeNow</h4>
-          <p>Réservez des taxis agréés et des voitures privées à Barcelone directement via l’application FreeNow.</p>
-          <a class="btn btn-primary" href="https://free-now.com/es/en/cities/barcelona/" target="_blank" rel="noopener">Télécharger l’application →</a>
-        </div>
-      </div>
-
-      <h4 class="subcat-heading">Service aéroport</h4>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>Aerobus</h4>
-          <p>Le bus express officiel entre l’aéroport d’El Prat et le centre-ville, avec un passage toutes les quelques minutes.</p>
-          <a class="btn btn-primary" href="https://aerobusbarcelona.es/en/" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">2</div>
-          <h4>TMB Métro — Aéroport (L9 Sud)</h4>
-          <p>Prenez le métro directement entre les terminaux de l’aéroport et la ville sur la ligne L9 Sud de TMB.</p>
-          <a class="btn btn-primary" href="https://www.tmb.cat/en/visit-barcelona/public-transport/metro-airport" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-        </div>
-              <div class="ticket-card">
-          <div class="dot">3</div>
-          <h4>Rodalies R2 Nord — Train de l’aéroport</h4>
-          <p>Le train régional reliant l’aéroport d’El Prat (terminal 2) à Barcelona-Sants et Passeig de Gràcia.</p>
-          <a class="btn btn-primary" href="https://rodalies.gencat.cat/en/" target="_blank" rel="noopener">Plus d’infos →</a>
-        </div>
-      </div>
-
-      <h4 class="subcat-heading">Bus</h4>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>ALSA</h4>
-          <p>Le réseau national d’autocars espagnol, utile pour les excursions et les trajets plus longs au départ de Barcelone.</p>
-          <a class="btn btn-primary" href="https://www.alsa.es/" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">2</div>
-          <h4>Moventis</h4>
-          <p>Opérateur de bus régional desservant des lignes à travers la Catalogne, à Barcelone et alentour.</p>
-          <a class="btn btn-primary" href="https://compras.moventis.es/online/" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-        </div>
-      </div>
-
-      <h4 class="subcat-heading">Billets de train régional</h4>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>Rodalies de Catalunya</h4>
-          <p>Le réseau ferroviaire régional officiel (lignes Rodalies/R) qui relie Barcelone aux villes voisines et à la côte.</p>
-          <a class="btn btn-primary" href="https://rodalies.gencat.cat/en/tarifes/servei_regionals/index.html" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-        </div>
-      </div>
-
-      <h4 class="subcat-heading">Train à grande vitesse</h4>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>Renfe</h4>
-          <p>L’opérateur ferroviaire national espagnol, avec les trains à grande vitesse AVE à destination et au départ de Barcelone.</p>
-          <a class="btn btn-primary" href="https://www.renfe.com/es/en" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">2</div>
-          <h4>Iryo</h4>
-          <p>Un opérateur ferroviaire à grande vitesse qui relie Barcelone à Madrid et à d’autres grandes villes espagnoles.</p>
-          <a class="btn btn-primary" href="https://iryo.eu/es/destinos/tren-a-barcelona" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-        </div>
-      </div>
-
-      <h4 class="subcat-heading">Réservation de croisières</h4>
-      <p class="subcat-intro">Pour les croisières au départ de Barcelone, voici les compagnies de croisière officielles qui desservent le port :</p>
-      <div class="ticket-grid">
-        <div class="ticket-card">
-          <div class="dot">1</div>
-          <h4>MSC Croisières — Départs de Barcelone</h4>
-          <p>Itinéraires de croisière en Méditerranée au départ du port de Barcelone.</p>
-          <a class="btn btn-primary" href="https://www.msccruises.com/" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">2</div>
-          <h4>Baleària</h4>
-          <p>Traversées en ferry de Barcelone vers les îles Baléares et l’Italie.</p>
-          <a class="btn btn-primary" href="https://www.balearia.com/en" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-        </div>
-        <div class="ticket-card">
-          <div class="dot">3</div>
-          <h4>GNV (Grandi Navi Veloci)</h4>
-          <p>Visites, dégustations et expériences avec nos partenaires : sports nautiques, vols, aventure, sports d’hiver et plus autour de Barcelone.</p>
-          <a class="btn btn-primary" href="https://www.gnv.it/en/ports/spain/barcelona" target="_blank" rel="noopener">Réserver des billets officiels →</a>
-        </div>
-              <div class="ticket-card">
-          <div class="dot">4</div>
-          <h4>ALSA Bus Nàutic</h4>
-          <p>Navette maritime électrique qui traverse le Port Vell, proposée parmi les services touristiques d’ALSA : du Moll de Drassanes (près du monument à Colomb) au Moll de Llevant, près de la plage de la Barceloneta, en environ 10 minutes.</p>
-          <a class="btn btn-primary" href="https://www.alsa.com/en/touristic-services/bus-nautic" target="_blank" rel="noopener">Plus d’infos →</a>
-        </div>
-      </div>
-    </div>
-
     <!-- Activities -->
         <!-- Combined Pass -->
   </div>
@@ -709,11 +555,12 @@
       <a href="/fr/">Accueil</a>
       <a href="/fr/tickets/">Attractions</a>
       <a href="/fr/day-trips/">Excursions</a>
-      <aNone href="/fr/layover/">Escale aéroport</a>
+      <a href="/fr/layover/">Escale aéroport</a>
       <a href="/fr/itinerary/">Itinéraire</a>
       <a href="/fr/activities/">Activités</a>
       <a href="/fr/events/">Événements &amp; festivals</a>
       <a href="/fr/city-pass/">City Pass</a>
+      <a href="/fr/plan-your-stay/">Préparer son séjour</a>
       <a href="/fr/savings/">Économies</a>
       <a href="/fr/disclosure/">Transparence</a>
       <a href="/fr/feedback/">Avis</a>

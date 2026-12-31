@@ -61,6 +61,7 @@
       <a class="nav-btn" href="/ja/activities/">アクティビティ</a>
       <a class="nav-btn" href="/ja/events/">イベント＆フェスティバル</a>
       <a class="nav-btn" href="/ja/city-pass/">シティパス</a>
+      <a class="nav-btn" href="/ja/plan-your-stay/">滞在ガイド</a>
 <a class="nav-btn" href="/ja/feedback/">ご意見・ご感想</a>
 <div class="lang-switch">
 <button type="button" class="lang-switch__toggle" id="langToggle" aria-haspopup="true" aria-expanded="false" title="このページを別の言語で見る"><svg class="lang-switch__globe" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 4 6 4 9s-1.5 6.3-4 9c-2.5-2.7-4-6-4-9s1.5-6.3 4-9z"/></svg><span class="lang-switch__current">日本語</span><svg class="lang-switch__chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -97,11 +98,10 @@
       <button class="cat-btn" data-cat="views">展望スポット＆観光</button>
       <button class="cat-btn" data-cat="shows">ショー＆ナイトライフ</button>
 <button class="cat-btn" data-cat="sports">スポーツ</button>
-<button class="cat-btn" data-cat="transport">交通</button>
 </div>
 
     <div class="ticket-search">
-      <input type="search" id="ticketSearch" placeholder="場所を検索（例：サグラダ・ファミリア、動物園、地下鉄）" aria-label="場所を検索" autocomplete="off">
+      <input type="search" id="ticketSearch" placeholder="場所を検索（例：サグラダ・ファミリア、動物園、美術館）" aria-label="場所を検索" autocomplete="off">
       <p class="ticket-noresults" id="ticketNoResults" hidden>見つかりませんでした。別のキーワードをお試しください。</p>
     </div>
 <!-- Gaudí landmarks -->
@@ -516,151 +516,6 @@
         </div>
       </div>
 </div>
-<!-- Transport -->
-<div class="cat-panel" id="cat-transport">
-<div class="cat-banner">
-<img alt="Barcelona transport" src="/images/illustration-transport.svg"/>
-<div>
-<h3>交通</h3>
-<p>バルセロナへの行き来や市内移動――自転車、地下鉄、タクシー、バス、電車、クルーズ港まで。</p>
-</div>
-</div>
-<h4 class="subcat-heading">自転車</h4>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>Bicing(ビシング)</h4>
-<p>バルセロナ公式のシェアサイクルサービス――登録すれば市内各所のステーションで自転車を借りたり返したりできます。</p>
-<a class="btn btn-primary" href="https://www.barcelona.cat/internationalwelcome/en/procedure/bicing-subscription" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">2</div>
-<h4>AMBici(アンビシ)</h4>
-<p>TMBが運営する地域シェアサイクルサービスで、バルセロナと周辺自治体をカバーしています。</p>
-<a class="btn btn-primary" href="https://www.tmb.cat/en/barcelona/ambici" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-</div>
-<h4 class="subcat-heading">市内交通</h4>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>TMB――地下鉄・バス運賃</h4>
-<p>TMBが運営するバルセロナの地下鉄、トラム、バス網の公式片道券・回数券。</p>
-<a class="btn btn-primary" href="https://www.tmb.cat/en/barcelona-fares-metro-bus" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-</div>
-<p class="pass-pointer fare-note">ℹ️ <strong>2027年1月1日からの公共交通料金：</strong> 地下鉄・バスの1回券 €3、T-casual（10回券・1ゾーン）€13.60。</p>
-      <p class="pass-pointer">地下鉄、バス、トラム、近郊列車、モンジュイックのケーブルカーを数日間利用する予定ですか? <a href="/ja/city-pass/">乗り放題のシティ・トラベルカードは、コンビネーションパスのページをご覧ください →</a></p>
-<h4 class="subcat-heading">タクシー</h4>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>Cabify(キャビファイ)</h4>
-<p>Cabifyアプリでバルセロナ市内のプライベート配車を予約できます。</p>
-<a class="btn btn-primary" href="https://cabify.com/en" rel="noopener" target="_blank">アプリを入手する →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">2</div>
-<h4>Bolt(ボルト)</h4>
-<p>バルセロナで利用できる配車アプリで、目的地までの短距離移動に便利です。</p>
-<a class="btn btn-primary" href="https://bolt.eu/en/cities/barcelona/" rel="noopener" target="_blank">アプリを入手する →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">3</div>
-<h4>FreeNow(フリーナウ)</h4>
-<p>FreeNowアプリを通じて、バルセロナの正規タクシーやハイヤーを直接予約できます。</p>
-<a class="btn btn-primary" href="https://free-now.com/es/en/cities/barcelona/" rel="noopener" target="_blank">アプリを入手する →</a>
-</div>
-</div>
-<h4 class="subcat-heading">空港アクセス</h4>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>Aerobus(エアロバス)</h4>
-<p>エル・プラット空港と市中心部を数分おきに結ぶ、公式の空港急行バス。</p>
-<a class="btn btn-primary" href="https://aerobusbarcelona.es/en/" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">2</div>
-<h4>TMB地下鉄――空港線(L9 Sud)</h4>
-<p>TMBのL9 Sud線を使えば、空港ターミナルと市内を地下鉄で直接移動できます。</p>
-<a class="btn btn-primary" href="https://www.tmb.cat/en/visit-barcelona/public-transport/metro-airport" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-        <div class="ticket-card">
-          <div class="dot">3</div>
-          <h4>Rodalies R2 Nord — 空港行き列車</h4>
-          <p>エル・プラット空港（ターミナル2）とバルセロナ・サンツ駅、パッサイグ・デ・グラシア駅を結ぶ近郊列車。</p>
-          <a class="btn btn-primary" href="https://rodalies.gencat.cat/en/" target="_blank" rel="noopener">詳細情報 →</a>
-        </div>
-      </div>
-<h4 class="subcat-heading">長距離バス</h4>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>ALSA(アルサ)</h4>
-<p>スペイン全土をカバーする長距離バス網で、バルセロナからの日帰り旅行や長距離移動に便利です。</p>
-<a class="btn btn-primary" href="https://www.alsa.es/" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">2</div>
-<h4>Moventis(モベンティス)</h4>
-<p>バルセロナ周辺およびカタルーニャ各地の路線を運行する地域バス会社。</p>
-<a class="btn btn-primary" href="https://compras.moventis.es/online/" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-</div>
-<h4 class="subcat-heading">近郊列車チケット</h4>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>カタルーニャ近郊鉄道(Rodalies)</h4>
-<p>バルセロナと周辺の町や海岸を結ぶ公式の近郊鉄道網(Rodalies/R線)。</p>
-<a class="btn btn-primary" href="https://rodalies.gencat.cat/en/tarifes/servei_regionals/index.html" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-</div>
-<h4 class="subcat-heading">高速鉄道</h4>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>Renfe(レンフェ)スペイン国鉄</h4>
-<p>スペインの国鉄で、バルセロナ発着のAVE高速列車も運行しています。</p>
-<a class="btn btn-primary" href="https://www.renfe.com/es/en" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">2</div>
-<h4>Iryo(イリョ)</h4>
-<p>バルセロナとマドリードなど、スペインの主要都市を結ぶ高速鉄道会社。</p>
-<a class="btn btn-primary" href="https://iryo.eu/es/destinos/tren-a-barcelona" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-</div>
-<h4 class="subcat-heading">クルーズ予約</h4>
-<p class="subcat-intro">バルセロナ発のクルーズについて、港を利用する公式クルーズ会社は以下の通りです:</p>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>MSCクルーズ――バルセロナ発着</h4>
-<p>バルセロナ港発着の地中海クルーズ航路。</p>
-<a class="btn btn-primary" href="https://www.msccruises.com/" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">2</div>
-<h4>Baleària(バレアリア)</h4>
-<p>バルセロナからバレアレス諸島およびイタリアへのフェリー航路。</p>
-<a class="btn btn-primary" href="https://www.balearia.com/en" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">3</div>
-<h4>GNV(グランディ・ナヴィ・ヴェローチ)</h4>
-<p>提携先のツアーや体験：マリンスポーツ、空の体験、アウトドア、ウィンタースポーツなど。</p>
-<a class="btn btn-primary" href="https://www.gnv.it/en/ports/spain/barcelona" rel="noopener" target="_blank">公式チケットを予約する →</a>
-</div>
-        <div class="ticket-card">
-          <div class="dot">4</div>
-          <h4>ALSA Bus Nàutic</h4>
-          <p>旧港（Port Vell）を横断する電動の水上シャトルで、ALSAの観光サービスとして紹介されています。コロンブスの塔近くのモル・デ・ドラサーネスから、バルセロネータ・ビーチ近くのモル・デ・リェバンまで約10分です。</p>
-          <a class="btn btn-primary" href="https://www.alsa.com/en/touristic-services/bus-nautic" target="_blank" rel="noopener">詳細情報 →</a>
-        </div>
-      </div>
-</div>
 <!-- Combined Pass -->
   </div>
 </section>
@@ -680,11 +535,12 @@
 <a href="/ja/">ホーム</a>
 <a href="/ja/tickets/">観光スポット</a>
 <a href="/ja/day-trips/">日帰り旅行</a>
-<aNone href="/ja/layover/">乗り継ぎ</a>
+<a href="/ja/layover/">乗り継ぎ</a>
 <a href="/ja/itinerary/">旅程プラン</a>
       <a href="/ja/activities/">アクティビティ</a>
       <a href="/ja/events/">イベント＆フェスティバル</a>
       <a href="/ja/city-pass/">シティパス</a>
+      <a href="/ja/plan-your-stay/">滞在ガイド</a>
 <a href="/ja/savings/">節約ガイド</a>
 <a href="/ja/disclosure/">運営情報</a>
 <a href="/ja/feedback/">ご意見・ご感想</a>

@@ -61,6 +61,7 @@
       <a class="nav-btn" href="/es/activities/">Actividades</a>
       <a class="nav-btn" href="/es/events/">Eventos y festivales</a>
       <a class="nav-btn" href="/es/city-pass/">City Pass</a>
+      <a class="nav-btn" href="/es/plan-your-stay/">Planifica tu estancia</a>
 <a class="nav-btn" href="/es/feedback/">Sugerencias</a>
 <div class="lang-switch">
 <button type="button" class="lang-switch__toggle" id="langToggle" aria-haspopup="true" aria-expanded="false" title="Ver esta página en otro idioma"><svg class="lang-switch__globe" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 4 6 4 9s-1.5 6.3-4 9c-2.5-2.7-4-6-4-9s1.5-6.3 4-9z"/></svg><span class="lang-switch__current">Español</span><svg class="lang-switch__chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -97,11 +98,10 @@
       <button class="cat-btn" data-cat="views">Miradores y visitas</button>
       <button class="cat-btn" data-cat="shows">Espectáculos y ocio nocturno</button>
 <button class="cat-btn" data-cat="sports">Deporte</button>
-<button class="cat-btn" data-cat="transport">Transporte</button>
 </div>
 
     <div class="ticket-search">
-      <input type="search" id="ticketSearch" placeholder="Busca lugares, p. ej. Sagrada Família, zoo, metro…" aria-label="Buscar lugares" autocomplete="off">
+      <input type="search" id="ticketSearch" placeholder="Busca lugares, p. ej. Sagrada Família, zoo, museo…" aria-label="Buscar lugares" autocomplete="off">
       <p class="ticket-noresults" id="ticketNoResults" hidden>No se han encontrado lugares: prueba con otra palabra.</p>
     </div>
 <!-- Gaudí landmarks -->
@@ -516,151 +516,6 @@
         </div>
       </div>
 </div>
-<!-- Transport -->
-<div class="cat-panel" id="cat-transport">
-<div class="cat-banner">
-<img alt="Barcelona transport" src="/images/illustration-transport.svg"/>
-<div>
-<h3>Transporte</h3>
-<p>Cómo llegar, salir y moverte por Barcelona — bicicletas, metro, taxis, autobuses, trenes y puertos de cruceros.</p>
-</div>
-</div>
-<h4 class="subcat-heading">Bicicleta</h4>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>Bicing</h4>
-<p>El sistema oficial de bicicletas compartidas de Barcelona — suscríbete para recoger y dejar bicis en estaciones de toda la ciudad.</p>
-<a class="btn btn-primary" href="https://www.barcelona.cat/internationalwelcome/en/procedure/bicing-subscription" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">2</div>
-<h4>AMBici</h4>
-<p>El servicio regional de bicicletas compartidas de TMB, que cubre Barcelona y los municipios cercanos.</p>
-<a class="btn btn-primary" href="https://www.tmb.cat/en/barcelona/ambici" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-</div>
-<h4 class="subcat-heading">Transporte urbano</h4>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>TMB — Tarifas de metro y autobús</h4>
-<p>Tarifas oficiales de billete sencillo y multiviaje para la red de metro, tranvía y autobús de Barcelona, gestionada por TMB.</p>
-<a class="btn btn-primary" href="https://www.tmb.cat/en/barcelona-fares-metro-bus" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-</div>
-<p class="pass-pointer fare-note">ℹ️ <strong>Tarifas de transporte público desde el 1 de enero de 2027:</strong> billete sencillo de metro/bus 3 €; T-casual (10 viajes, 1 zona) 13,60 €.</p>
-      <p class="pass-pointer">¿Vas a usar el metro, el autobús, el tranvía, los trenes de cercanías y el funicular de Montjuïc durante varios días? <a href="/es/city-pass/">Consulta nuestra sección de pases combinados para la City Travel Card de uso ilimitado →</a></p>
-<h4 class="subcat-heading">Taxi</h4>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>Cabify</h4>
-<p>Reserva un trayecto privado por Barcelona a través de la app de Cabify.</p>
-<a class="btn btn-primary" href="https://cabify.com/en" rel="noopener" target="_blank">Consigue la app →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">2</div>
-<h4>Bolt</h4>
-<p>App de VTC que opera en Barcelona para trayectos rápidos de un punto a otro.</p>
-<a class="btn btn-primary" href="https://bolt.eu/en/cities/barcelona/" rel="noopener" target="_blank">Consigue la app →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">3</div>
-<h4>FreeNow</h4>
-<p>Reserva taxis autorizados y coches privados en Barcelona directamente desde la app de FreeNow.</p>
-<a class="btn btn-primary" href="https://free-now.com/es/en/cities/barcelona/" rel="noopener" target="_blank">Consigue la app →</a>
-</div>
-</div>
-<h4 class="subcat-heading">Servicio al aeropuerto</h4>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>Aerobús</h4>
-<p>El autobús exprés oficial entre el aeropuerto de El Prat y el centro de la ciudad, con salidas cada pocos minutos.</p>
-<a class="btn btn-primary" href="https://aerobusbarcelona.es/en/" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">2</div>
-<h4>Metro TMB — Aeropuerto (L9 Sud)</h4>
-<p>Viaja en metro directamente entre las terminales del aeropuerto y la ciudad con la línea L9 Sud de TMB.</p>
-<a class="btn btn-primary" href="https://www.tmb.cat/en/visit-barcelona/public-transport/metro-airport" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-        <div class="ticket-card">
-          <div class="dot">3</div>
-          <h4>Rodalies R2 Nord — Tren al aeropuerto</h4>
-          <p>El tren regional que une el aeropuerto de El Prat (Terminal 2) con Barcelona-Sants y Passeig de Gràcia.</p>
-          <a class="btn btn-primary" href="https://rodalies.gencat.cat/en/" target="_blank" rel="noopener">Más información →</a>
-        </div>
-      </div>
-<h4 class="subcat-heading">Autobús</h4>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>ALSA</h4>
-<p>La red nacional de autocares de España, útil para excursiones de un día y trayectos más largos fuera de Barcelona.</p>
-<a class="btn btn-primary" href="https://www.alsa.es/" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">2</div>
-<h4>Moventis</h4>
-<p>Operador de autobuses regionales que cubre rutas por Cataluña, dentro y alrededor de Barcelona.</p>
-<a class="btn btn-primary" href="https://compras.moventis.es/online/" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-</div>
-<h4 class="subcat-heading">Billetes de tren de cercanías</h4>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>Rodalies de Catalunya</h4>
-<p>La red oficial de trenes regionales (Rodalies/líneas R) que conecta Barcelona con las poblaciones cercanas y la costa.</p>
-<a class="btn btn-primary" href="https://rodalies.gencat.cat/en/tarifes/servei_regionals/index.html" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-</div>
-<h4 class="subcat-heading">Tren de alta velocidad</h4>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>Renfe</h4>
-<p>El operador ferroviario nacional de España, incluidos los trenes de alta velocidad AVE con origen y destino en Barcelona.</p>
-<a class="btn btn-primary" href="https://www.renfe.com/es/en" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">2</div>
-<h4>Iryo</h4>
-<p>Operador de alta velocidad que conecta Barcelona con Madrid y otras grandes ciudades españolas.</p>
-<a class="btn btn-primary" href="https://iryo.eu/es/destinos/tren-a-barcelona" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-</div>
-<h4 class="subcat-heading">Reserva de cruceros</h4>
-<p class="subcat-intro">Para cruceros que salen de Barcelona, estas son las navieras oficiales que operan en el puerto:</p>
-<div class="ticket-grid">
-<div class="ticket-card">
-<div class="dot">1</div>
-<h4>MSC Cruceros — Salidas desde Barcelona</h4>
-<p>Itinerarios de cruceros por el Mediterráneo con salida desde el puerto de Barcelona.</p>
-<a class="btn btn-primary" href="https://www.msccruises.com/" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">2</div>
-<h4>Baleària</h4>
-<p>Travesías en ferry desde Barcelona a las Islas Baleares e Italia.</p>
-<a class="btn btn-primary" href="https://www.balearia.com/en" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-<div class="ticket-card">
-<div class="dot">3</div>
-<h4>GNV (Grandi Navi Veloci)</h4>
-<p>Tours, catas y experiencias con nuestros socios: deportes acuáticos, vuelos, aventura, deportes de invierno y más en Barcelona.</p>
-<a class="btn btn-primary" href="https://www.gnv.it/en/ports/spain/barcelona" rel="noopener" target="_blank">Reservar entradas oficiales →</a>
-</div>
-        <div class="ticket-card">
-          <div class="dot">4</div>
-          <h4>ALSA Bus Nàutic</h4>
-          <p>Lanzadera acuática eléctrica que cruza el Port Vell, incluida en los servicios turísticos de ALSA: del Moll de Drassanes (junto al monumento a Colón) al Moll de Llevant, junto a la playa de la Barceloneta, en unos 10 minutos.</p>
-          <a class="btn btn-primary" href="https://www.alsa.com/en/touristic-services/bus-nautic" target="_blank" rel="noopener">Más información →</a>
-        </div>
-      </div>
-</div>
 <!-- Combined Pass -->
   </div>
 </section>
@@ -680,11 +535,12 @@
 <a href="/es/">Inicio</a>
 <a href="/es/tickets/">Atracciones</a>
 <a href="/es/day-trips/">Excursiones</a>
-<aNone href="/es/layover/">Escala aeropuerto</a>
+<a href="/es/layover/">Escala aeropuerto</a>
 <a href="/es/itinerary/">Itinerario</a>
       <a href="/es/activities/">Actividades</a>
       <a href="/es/events/">Eventos y festivales</a>
       <a href="/es/city-pass/">City Pass</a>
+      <a href="/es/plan-your-stay/">Planifica tu estancia</a>
 <a href="/es/savings/">Ahorro</a>
 <a href="/es/disclosure/">Transparencia</a>
 <a href="/es/feedback/">Sugerencias</a>
