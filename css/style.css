@@ -1125,3 +1125,5 @@ button{font-family:var(--font-body);cursor:pointer;}
 #cat-accommodation .stay-links{flex-wrap:nowrap;gap:6px;}
 #cat-accommodation .stay-links .btn{flex:1 1 auto;white-space:nowrap;padding:9px 6px;font-size:12.5px;}
 #plan-your-stay .cat-banner img{object-fit:contain;}
+.ess-links{display:flex;flex-wrap:wrap;gap:8px;margin:0;flex-grow:0 !important;}
+.ess-links .btn{padding:8px 14px;font-size:13.5px;}
