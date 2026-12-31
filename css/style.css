@@ -1087,3 +1087,18 @@ button{font-family:var(--font-body);cursor:pointer;}
 .lay-fit{font-size:12.5px;opacity:.85;}
 .lay-plan[hidden]{display:none;}
 @media (max-width:700px){.lay-picker{grid-template-columns:repeat(2,1fr);}}
+
+/* Desktop header: language menu top right beside the logo, all tabs on one row below */
+@media (min-width:861px){
+  .header-inner{position:relative;}
+  .main-nav{flex-basis:100%;gap:2px;}
+  .main-nav .nav-btn{padding:10px 11px;font-size:14px;white-space:nowrap;}
+  .main-nav .lang-switch{position:absolute;top:17px;right:28px;margin:0;padding:0;border:0;}
+}
+/* Narrow phones: keep the menu button on screen when the tagline is long */
+@media (max-width:520px){
+  .header-inner{padding-left:16px;padding-right:16px;gap:12px;}
+  .brand{flex-shrink:1;min-width:0;}
+  .brand-text .brand-tag{letter-spacing:.5px;}
+  .nav-toggle{flex-shrink:0;}
+}
