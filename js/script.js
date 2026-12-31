@@ -185,3 +185,14 @@ if (ticketSearch) {
     });
   });
 }
+
+// ===== Layover route picker =====
+document.querySelectorAll('.lay-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.lay-btn').forEach(b => {
+      b.classList.toggle('active', b === btn);
+      b.setAttribute('aria-pressed', b === btn);
+    });
+    document.querySelectorAll('.lay-plan').forEach(p => { p.hidden = p.id !== 'lay-' + btn.dataset.lay; });
+  });
+});
